@@ -1,4 +1,4 @@
-# [Wildlife in Sri Lanka](https://aaquib666.github.io/wildlifesanctuary.github.io/)
+# [Wildlife in Sri Lanka](https://aaquib666.github.io/wildlife-sanctuary/)
 
 A field guide to Sri Lanka's leopards, elephants, endemic species and national parks, and the people working to protect them. Originally built for a first-year Web Design module, now fully redesigned and rebuilt.
 
@@ -29,24 +29,11 @@ assets/logo.svg    vector logo
 
 No frameworks, no build step and no runtime dependencies besides Google Fonts (Fraunces + Instrument Sans).
 
-## Run locally
-
-Any static server works. Opening the files directly also works, but a server is closer to GitHub Pages:
-
-```powershell
-python -m http.server 8000
-```
 
 ## About accounts and data
 
 This is a static site with no back end, so newsletter sign-ups, contact messages and member accounts are stored in the visitor's own browser (`localStorage`). Passwords are salted and hashed with SHA-256 using the Web Crypto API and never stored as plain text. The admin account keeps the original email; its password is checked against a hash, so it no longer appears in the source code. For a real deployment, these features need a server.
 
-## Accessibility & performance
-
-- Semantic landmarks, skip link, visible focus styles, ARIA tabs/carousel/dialog patterns, keyboard support throughout
-- Respects `prefers-reduced-motion`
-- Responsive images with `srcset`, explicit dimensions and lazy loading; Google Maps load only on request
-- Image payload reduced from ~27 MB of originals to ~9 MB of resized variants, with most pages loading only a fraction of that
 
 ## Credits
 
