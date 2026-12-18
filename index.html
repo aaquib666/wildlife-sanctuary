@@ -1,249 +1,452 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB" class="no-js">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wildlife in Sri Lanka</title>
-
-    <!--- Social Media Icons Link -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-
-    <!-- Add Favicon -->
-    <link rel="icon" href="./Images/logoico.ico" type="icon/ico">
-    <link rel="shortcut icon" href="./Images/logoico.ico" type="icon/ico">
-
-    <link href="./styles.css" rel="stylesheet">
-
-    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png">
-    <link rel="manifest" href="./site.webmanifest">
-    <link rel="mask-icon" href="./safari-pinned-tab.svg" color="#5bbad5">
-    <meta name="msapplication-TileColor" content="#f2eee4">
-    <meta name="theme-color" content="#ffffff">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wildlife in Sri Lanka: Where the wild still roams</title>
+  <meta name="description" content="Explore Sri Lanka's leopards, elephants, endemic birds and national parks, and discover how this island's extraordinary wildlife is being protected.">
+  <meta name="theme-color" content="#0b120e">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Wildlife in Sri Lanka: Where the wild still roams">
+  <meta property="og:description" content="A field guide to the island's leopards, elephants, endemic species and national parks.">
+  <meta property="og:image" content="assets/img/leopards-tree.jpg">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Instrument+Sans:wght@400..600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
 </head>
-<body>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"></div>
 
-    <header id="header">
-        <!--adding the logo-->
-      
-       <!--Navigation Bar--> 
-       <section class="logo">
-           <a href="./index.html"><img class="logo" src="./Images/logopng-removebg.png" alt="w-logo" width="100px"></a>
-       </section>
-       
-       <nav>
-        <ul class="navlinks">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="introduction.html">Sri Lankan Wildlife Introduction</a></li>
-            <li><a href="department.html">Department of Wildlife Conservation</a></li>
-            <li><a href="sl_leopard.html">Sri Lankan Leopards</a></li>
-            <li><a href="animals_in_srilanka.html">Animals in Sri Lanka</a></li>
+  <header class="site-header">
+    <div class="container container--wide site-header__inner">
+      <a class="brand" href="index.html" aria-label="Wildlife in Sri Lanka home page">
+        <img src="assets/logo.svg" alt="" width="40" height="40">
+        <span class="brand__text"><span class="brand__name">Wildlife</span><span class="brand__sub">in Sri Lanka</span></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="introduction.html">Introduction</a></li>
+          <li><a href="animals_in_srilanka.html">Animals</a></li>
+          <li><a href="sl_leopard.html">Leopards</a></li>
+          <li><a href="department.html">The Department</a></li>
+          <li><a href="contact.html">Contact</a></li>
         </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn--sm btn--ghost" href="signup.html">Sign in</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu"><span></span></button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-nav" id="mobile-nav">
+    <nav aria-label="Mobile">
+      <ol>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="introduction.html">Introduction</a></li>
+        <li><a href="animals_in_srilanka.html">Animals</a></li>
+        <li><a href="sl_leopard.html">Leopards</a></li>
+        <li><a href="department.html">The Department</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="signup.html">Sign in</a></li>
+      </ol>
+      <div class="mobile-nav__foot"><span class="mono">7.8731° N · 80.7718° E</span><span>Protecting the island's wild heart</span></div>
     </nav>
-    <a class="contact" a href="signup.html" ><button>Login</button></a>
-        <section class="menubtn">
-            <input type="checkbox" role="button" aria-label="Display The Menu" class="menu">
-        </section>
-        <section class="dropdown_menu">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="introduction.html">Sri Lankan Wildlife Introduction</a></li>
-            <li><a href="department.html">Department of Wildlife Conservation</a></li>
-            <li><a href="sl_leopard.html">Sri Lankan Leopards</a></li>
-            <li><a href="animals_in_srilanka.html">Animals in Sri Lanka</a></li>
-            <li><a href="signup.html">Login</a></li>
-        </section>
-           <script>
-               const menu_btn = document.querySelector('.menubtn')
-               const menubtnICON = document.querySelector('.menu_btn input')
-               const dropmenu = document.querySelector('.dropdown_menu')
-    
-               menu_btn.onclick = function(){
-                   dropmenu.classList.toggle('open')
-                   const isOpen = dropmenu.classList.contains('open')
-               }
-
-               function contentData() {
-    return {
-        title: '',
-        content: '',
-        async init() {
-            const response = await fetch('index.json');
-            const data = await response.json();
-            this.title = data.title;
-            this.content = data.content;
-        }
-    }
-}
-
-document.addEventListener('DOMContentLoaded', function () {
-    const app = contentData();
-    app.init();
-});
-           </script>
-      </header>
-
-<main>
-
-    <!-- Hero Banner -->
-<section class="hero-banner">
-    <section class="banner-content">
-        <h1>Welcome to Wildlife in Sri Lanka</h1>
-    </section>
-</section>
-
-    <section class="line"></section>        
-
-    <section class="herobox" x-data="contentData()">
-        <h1 x-text="title"></h1>
-        <p x-html="content"></p>
-    </section>
-
-    <h2>Our Mission: What Do We Plan to Accomplish Here?</h2>
-<p>Embark on a journey with us as we set out to achieve our goals and make a lasting impact. Curious to learn more? Click the button below.</p>
-
-<!-- Read More Button -->
-
-<section class="read-more-container">
-    <button class="glow-on-hover">Read More</button>
-</section>
-
-<!--- Vision Statement --->
-
-<div x-data="{
-    visionStatement: {},
-    editingVision: false,
-    keyObjectives: [],
-    fetchVisionData: async function() {
-        const response = await fetch('./index.json');
-        const data = await response.json();
-        this.visionStatement = data.visionStatement;
-        this.keyObjectives = data.keyObjectives;
-        // Retrieve data from local storage if available
-        const storedVisionStatement = localStorage.getItem('visionStatement');
-        if (storedVisionStatement) {
-            this.visionStatement = JSON.parse(storedVisionStatement);
-        }
-    },
-    editVision: function() {
-        this.editingVision = true;
-    },
-    saveVision: function() {
-        localStorage.setItem('visionStatement', JSON.stringify(this.visionStatement));
-        this.editingVision = false;
-    }
-}" x-init="fetchVisionData">
-    <section>
-        <h2 x-text="visionStatement.title"></h2>
-        <p x-text="visionStatement.description" x-show="!editingVision"></p>
-        <textarea x-model="visionStatement.description" x-show="editingVision"></textarea>
-        <button x-show="!editingVision" @click="editVision">Edit</button>
-        <button x-show="editingVision" @click="saveVision">Save</button>
-    </section>
-</div>
-
-<!-- KeyProjects -->
-
-<div x-data="{
-    projects: [],
-    editingProjects: false,
-    fetchProjects: async function() {
-        const response = await fetch('./index.json');
-        const data = await response.json();
-        this.projects = data.projects;
-        // Retrieve data from local storage if available
-        const storedProjects = localStorage.getItem('projects');
-        if (storedProjects) {
-            this.projects = JSON.parse(storedProjects);
-        }
-    },
-    editProjects: function() {
-        this.editingProjects = true;
-    },
-    saveProjects: function() {
-        localStorage.setItem('projects', JSON.stringify(this.projects));
-        this.editingProjects = false;
-    }
-}" x-init="fetchProjects">
-    <section class="key-projects">
-        <h1>Key Projects Done by Us;</h1>
-        <section class="project-container">
-            <template x-for="project in projects" :key="project.id">
-                <section class="project">
-                    <img :src="project.image" :alt="project.alt">
-                    <h2 x-text="project.name"></h2>
-                    <p x-text="project.description" x-show="!editingProjects"></p>
-                    <textarea x-model="project.description" x-show="editingProjects"></textarea>
-                </section>
-            </template>
-        </section>
-        <button x-show="!editingProjects" @click="editProjects">Edit</button>
-        <button x-show="editingProjects" @click="saveProjects">Save</button>
-    </section>
-</div>
-
-</main>
-
-<!-- Footer -->  
-
-<footer>
-    <section class="footer">
-        <section class="row-socials">
-            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">
-                <i class="fab fa-facebook-square"></i></a>
-
-            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">
-                <i class="fa-brands fa-instagram"></i></a>
-
-            <a href="https://www.x.com" target="_blank" rel="noopener noreferrer">
-                <i class="fa-brands fa-square-x-twitter"></i></a>
-
-            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">
-                <i class="fa-brands fa-linkedin"></i></a>
-        </section>
-        
-        <section class="row-links">
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="services">Our Services</a></li>
-                <li><a href="department.html">About Us</a></li>
-                <li><a href="tos">Terms & Conditions</a></li>
-                <li><a href="#">Contact Us</a></li>
-            </ul>
-        </section>
-
-<!--- Newsletter --->
-      
-<div class="container">
-
-    <h2 id="newltr-hd">Subscribe to Our Newsletter</h2>
-
-      <form x-data="newsletterForm()" x-on:submit.prevent="subscribe">
-        <input type="text" placeholder="Enter Email address" x-model="email" required>
-        <input type="submit" value="Subscribe">
-      </form>
-
   </div>
-        
-        <section class="row">
-            &copy; 2024 Wildlife in Sri Lanka. All rights reserved. 
-        </section>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__media">
+        <img src="assets/img/leopards-tree.jpg" srcset="assets/img/leopards-tree-sm.jpg 760w, assets/img/leopards-tree.jpg 1800w" sizes="100vw" width="1800" height="1200" alt="Two Sri Lankan leopards resting in the branches of a tree" fetchpriority="high" decoding="async">
+      </div>
+      <div class="container container--wide">
+        <div class="hero__content">
+          <p class="eyebrow fade-up" style="--d:.1s">A field guide to the island's wild heart</p>
+          <h1 id="hero-title" class="reveal-lines">
+            <span class="line"><span style="--i:0">Where the</span></span>
+            <span class="line"><span style="--i:1"><em>wild</em> still</span></span>
+            <span class="line"><span style="--i:2">roams.</span></span>
+          </h1>
+          <p class="fade-up" style="--d:.7s">From leopards draped over Yala's rocks to hundreds of elephants gathering at Minneriya, Sri Lanka holds more wildlife per square kilometre than almost anywhere on Earth. Explore it, understand it, and help protect it.</p>
+          <div class="hero__actions fade-up" style="--d:.85s">
+            <a class="btn" href="introduction.html">Explore the parks
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn btn--ghost" href="animals_in_srilanka.html">Meet the animals</a>
+          </div>
+        </div>
+        <div class="hero__meta fade-up" style="--d:1.05s">
+          <dl>
+            <div><dt>Coordinates</dt><dd>7.87° N, 80.77° E</dd></div>
+            <div><dt>Island area</dt><dd>65,610 km²</dd></div>
+            <div><dt>Status</dt><dd>Global biodiversity hotspot</dd></div>
+          </dl>
+          <a class="scroll-cue" href="#mission"><span class="scroll-cue__line" aria-hidden="true"></span>Scroll to explore</a>
+        </div>
+      </div>
     </section>
 
-<!-- World Wildlife Fund (WWF) -->
-<!-- https://www.worldwildlife.org/ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group"><span>Sri Lankan leopard</span><span>Asian elephant</span><span>Sloth bear</span><span>Blue magpie</span><span>Purple-faced langur</span><span>Leatherback turtle</span><span>Painted stork</span><span>Grey hornbill</span><span>Sambar deer</span><span>Toque macaque</span></div>
+        <div class="marquee__group"><span>Sri Lankan leopard</span><span>Asian elephant</span><span>Sloth bear</span><span>Blue magpie</span><span>Purple-faced langur</span><span>Leatherback turtle</span><span>Painted stork</span><span>Grey hornbill</span><span>Sambar deer</span><span>Toque macaque</span></div>
+      </div>
+    </div>
 
-<!-- National Geographic Society -->
-<!-- https://www.nationalgeographic.org/ -->
+    <section class="section" id="mission" aria-labelledby="mission-title">
+      <div class="container">
+        <div class="split split--wide-right">
+          <div class="flow" data-reveal>
+            <p class="eyebrow">Our mission</p>
+            <h2 id="mission-title">Nature's heroes need <em>a voice.</em></h2>
+            <p class="lede">Sri Lanka is smaller than Ireland, yet it shelters leopards, elephants, sloth bears, blue whales and hundreds of species found nowhere else on the planet.</p>
+            <p>This project exists to tell their story. We bring together field knowledge about the island's national parks, its endemic species and the threats they face, so that visitors travel more responsibly, students learn more deeply and every reader leaves knowing one more way to help.</p>
+            <p>Because the most powerful conservation tool is still the simplest one: people who care, because they understand.</p>
+            <p><a class="link-arrow" href="department.html">How conservation works here
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+          </div>
+          <div class="media-stack">
+            <figure class="media media--tall" data-clip>
+              <img src="assets/img/leopard-portrait.jpg" width="736" height="1181" loading="lazy" decoding="async" alt="A leopard gazing upwards through dense green foliage">
+            </figure>
+            <figure class="media media--wide" data-reveal="scale">
+              <img src="assets/img/bee-eaters-sm.jpg" width="760" height="449" loading="lazy" decoding="async" alt="Three green bee-eaters perched on a weathered branch">
+            </figure>
+          </div>
+        </div>
 
-<!-- United Nations Environment Programme (UNEP) -->
-<!-- https://www.unep.org/ -->
+        <div class="stats mt-xl" data-stagger>
+          <div class="stat" data-reveal><p class="stat__num" data-count="130"><span data-count-value>0</span><sup>+</sup></p><p class="stat__label">individual leopards identified within Yala National Park</p></div>
+          <div class="stat" data-reveal><p class="stat__num" data-count="300"><span data-count-value>0</span><sup>+</sup></p><p class="stat__label">elephants at Minneriya's dry-season "Gathering"</p></div>
+          <div class="stat" data-reveal><p class="stat__num" data-count="215"><span data-count-value>0</span></p><p class="stat__label">bird species recorded in Yala alone</p></div>
+          <div class="stat" data-reveal><p class="stat__num" data-count="60"><span data-count-value>0</span><sup>+</sup></p><p class="stat__label">coral species on Hikkaduwa's fringing reef</p></div>
+        </div>
+      </div>
+    </section>
 
-<!-- IUCN Red List of Threatened Species -->
-<!-- https://www.iucnredlist.org/ -->
-    
-</footer>
-    <script src="./script.js"></script>
-    <script src="//unpkg.com/alpinejs" defer></script>
+    <section class="section section--darker" aria-labelledby="map-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div class="flow" data-reveal>
+            <p class="eyebrow">Explore the island</p>
+            <h2 id="map-title">One island, <em>many worlds.</em></h2>
+          </div>
+          <p class="lede" data-reveal>Misty cloud forest, dry-zone scrub, ancient reservoirs and coral reef, all within a day's drive. Select a place on the map to begin.</p>
+        </div>
+
+        <div class="island" data-island>
+          <div class="island__map" data-reveal="fade">
+            <svg viewBox="0 0 400 670" role="group" aria-label="Map of Sri Lanka with featured wildlife locations">
+              <defs><clipPath id="land-clip"><path d="M102.4,20.8 Q116.8,19.2 132,29.6 Q147.2,40 155.2,52 Q163.2,64 187.2,86.4 Q211.2,108.8 221.6,128.8 Q232,148.8 246.4,170.4 Q260.8,192 268.8,206.4 Q276.8,220.8 284.8,224.8 Q292.8,228.8 300,250.4 Q307.2,272 317.6,296 Q328,320 340,338.4 Q352,356.8 362.4,381.6 Q372.8,406.4 375.2,431.2 Q377.6,456 376,476 Q374.4,496 366.4,520 Q358.4,544 340.8,560 Q323.2,576 307.2,588 Q291.2,600 275.2,607.2 Q259.2,614.4 233.6,621.6 Q208,628.8 191.2,636.8 Q174.4,644.8 163.2,642.4 Q152,640 133.6,633.6 Q115.2,627.2 105.6,618.4 Q96,609.6 90.4,596.8 Q84.8,584 79.2,561.6 Q73.6,539.2 64.8,511.2 Q56,483.2 54.4,461.6 Q52.8,440 49.6,409.6 Q46.4,379.2 46.4,349.6 Q46.4,320 41.6,296 Q36.8,272 45.6,260 Q54.4,248 58.4,233.6 Q62.4,219.2 65.6,201.6 Q68.8,184 74.4,168 Q80,152 88,132 Q96,112 100,92 Q104,72 90.4,60.8 Q76.8,49.6 72,40.8 Q67.2,32 77.6,27.2 Q88,22.4 102.4,20.8Z"/></clipPath></defs>
+              <g class="island__grid" aria-hidden="true">
+                <line x1="80" y1="0" x2="80" y2="670"/><line x1="240" y1="0" x2="240" y2="670"/>
+                <line x1="0" y1="152" x2="400" y2="152"/><line x1="0" y1="312" x2="400" y2="312"/><line x1="0" y1="472" x2="400" y2="472"/><line x1="0" y1="632" x2="400" y2="632"/>
+              </g>
+              <g aria-hidden="true">
+                <text class="island__label" x="84" y="664">80°E</text><text class="island__label" x="244" y="664">81°E</text>
+                <text class="island__label" x="4" y="148">9°N</text><text class="island__label" x="4" y="308">8°N</text><text class="island__label" x="4" y="468">7°N</text>
+                <text class="island__label" x="262" y="96">BAY OF BENGAL</text>
+                <text class="island__label" x="250" y="656">INDIAN OCEAN</text>
+              </g>
+              <path class="island__land" aria-hidden="true" d="M102.4,20.8 Q116.8,19.2 132,29.6 Q147.2,40 155.2,52 Q163.2,64 187.2,86.4 Q211.2,108.8 221.6,128.8 Q232,148.8 246.4,170.4 Q260.8,192 268.8,206.4 Q276.8,220.8 284.8,224.8 Q292.8,228.8 300,250.4 Q307.2,272 317.6,296 Q328,320 340,338.4 Q352,356.8 362.4,381.6 Q372.8,406.4 375.2,431.2 Q377.6,456 376,476 Q374.4,496 366.4,520 Q358.4,544 340.8,560 Q323.2,576 307.2,588 Q291.2,600 275.2,607.2 Q259.2,614.4 233.6,621.6 Q208,628.8 191.2,636.8 Q174.4,644.8 163.2,642.4 Q152,640 133.6,633.6 Q115.2,627.2 105.6,618.4 Q96,609.6 90.4,596.8 Q84.8,584 79.2,561.6 Q73.6,539.2 64.8,511.2 Q56,483.2 54.4,461.6 Q52.8,440 49.6,409.6 Q46.4,379.2 46.4,349.6 Q46.4,320 41.6,296 Q36.8,272 45.6,260 Q54.4,248 58.4,233.6 Q62.4,219.2 65.6,201.6 Q68.8,184 74.4,168 Q80,152 88,132 Q96,112 100,92 Q104,72 90.4,60.8 Q76.8,49.6 72,40.8 Q67.2,32 77.6,27.2 Q88,22.4 102.4,20.8Z"/>
+              <g clip-path="url(#land-clip)" aria-hidden="true">
+                <ellipse class="island__contour" cx="200" cy="470" rx="28" ry="34"/>
+                <ellipse class="island__contour" cx="200" cy="468" rx="62" ry="78"/>
+                <ellipse class="island__contour" cx="198" cy="462" rx="100" ry="128"/>
+                <ellipse class="island__contour" cx="196" cy="452" rx="142" ry="186"/>
+                <ellipse class="island__contour" cx="192" cy="440" rx="190" ry="250"/>
+              </g>
+              <g class="pin" data-park="yala" data-kind="park" role="button" tabindex="0" aria-label="Yala National Park" transform="translate(312 568)"><circle class="pin__pulse" r="6"/><circle class="pin__dot" r="6"/><text class="pin__text" x="-12" y="4" text-anchor="end">Yala</text></g>
+              <g class="pin" data-park="wilpattu" data-kind="park" role="button" tabindex="0" aria-label="Wilpattu National Park" transform="translate(83 240)"><circle class="pin__pulse" r="6"/><circle class="pin__dot" r="6"/><text class="pin__text" x="12" y="4">Wilpattu</text></g>
+              <g class="pin" data-park="kumana" data-kind="park" role="button" tabindex="0" aria-label="Kumana National Park" transform="translate(346 540)"><circle class="pin__pulse" r="6"/><circle class="pin__dot" r="6"/><text class="pin__text" x="0" y="-14" text-anchor="middle">Kumana</text></g>
+              <g class="pin" data-park="horton" data-kind="park" role="button" tabindex="0" aria-label="Horton Plains National Park" transform="translate(208 504)"><circle class="pin__pulse" r="6"/><circle class="pin__dot" r="6"/><text class="pin__text" x="12" y="4">Horton Plains</text></g>
+              <g class="pin" data-park="minneriya" data-kind="park" role="button" tabindex="0" aria-label="Minneriya National Park" transform="translate(216 307)"><circle class="pin__pulse" r="6"/><circle class="pin__dot" r="6"/><text class="pin__text" x="12" y="4">Minneriya</text></g>
+              <g class="pin" data-park="hikkaduwa" data-kind="marine" role="button" tabindex="0" aria-label="Hikkaduwa Marine National Park" transform="translate(99 608)"><circle class="pin__pulse" r="6"/><circle class="pin__dot" r="6"/><text class="pin__text" x="-12" y="4" text-anchor="end">Hikkaduwa</text></g>
+              <g class="pin" data-park="dwc" data-kind="hq" role="button" tabindex="0" aria-label="Department of Wildlife Conservation, Colombo" transform="translate(69 488)"><circle class="pin__pulse" r="6"/><circle class="pin__dot" r="6"/><text class="pin__text" x="12" y="4">DWC · Colombo</text></g>
+            </svg>
+            <ul class="island__legend" aria-hidden="true">
+              <li><i></i>National park</li><li><i class="sea"></i>Marine park</li><li><i class="hq"></i>Headquarters</li>
+            </ul>
+          </div>
+
+          <div data-reveal>
+            <div class="island__panel" aria-live="polite">
+              <article data-park-panel="yala">
+                <div class="island__panel-media"><img src="assets/img/leopard-rock-sm.jpg" width="760" height="507" loading="lazy" decoding="async" alt="A leopard lying on a granite outcrop in Yala"></div>
+                <div class="island__panel-body">
+                  <span class="tag">South-east · Dry zone</span>
+                  <h3>Yala National Park</h3>
+                  <p>One of the highest leopard densities on Earth, set among rock outcrops, lagoons and dunes on the Indian Ocean coast.</p>
+                  <p class="mono">Est. 1938 · 44 mammal species · Best Feb–Jul</p>
+                  <a class="link-arrow" href="yala.html">Explore Yala <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                </div>
+              </article>
+              <article data-park-panel="wilpattu" hidden>
+                <div class="island__panel-media"><img src="assets/img/wilpattu-track-sm.jpg" width="760" height="521" loading="lazy" decoding="async" alt="A jeep on a sandy track through Wilpattu's dense forest"></div>
+                <div class="island__panel-body">
+                  <span class="tag">North-west · Land of lakes</span>
+                  <h3>Wilpattu National Park</h3>
+                  <p>Sri Lanka's largest national park, with dense forest broken by sand-rimmed natural lakes called <em>villus</em>.</p>
+                  <p class="mono">131,000 ha · Ramsar wetland · Best Feb–Jul</p>
+                  <a class="link-arrow" href="wilpattu.html">Explore Wilpattu <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                </div>
+              </article>
+              <article data-park-panel="kumana" hidden>
+                <div class="island__panel-media"><img src="assets/img/painted-storks-sm.jpg" width="760" height="425" loading="lazy" decoding="async" alt="Painted storks wading in shallow water"></div>
+                <div class="island__panel-body">
+                  <span class="tag">Far east · Birds &amp; leopards</span>
+                  <h3>Kumana National Park</h3>
+                  <p>Remote and quiet. Once famed for the nesting birds of Kumana Villu, now increasingly known for its leopards.</p>
+                  <p class="mono">Connected to Yala · Fewer crowds</p>
+                  <a class="link-arrow" href="sl_leopard.html#parks">Leopards of Kumana <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                </div>
+              </article>
+              <article data-park-panel="horton" hidden>
+                <div class="island__panel-media"><img src="assets/img/horton-plains-sm.jpg" width="760" height="570" loading="lazy" decoding="async" alt="Rolling montane grassland and a lake at Horton Plains"></div>
+                <div class="island__panel-body">
+                  <span class="tag">Central highlands · 2,100 m</span>
+                  <h3>Horton Plains</h3>
+                  <p>The "Roof of the Island": cloud forest and montane grassland grazed by herds of sambar deer.</p>
+                  <p class="mono">Cool climate · Endemic-rich</p>
+                  <a class="link-arrow" href="introduction.html#horton">Visit Horton Plains <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                </div>
+              </article>
+              <article data-park-panel="minneriya" hidden>
+                <div class="island__panel-media"><img src="assets/img/elephants-river.jpg" width="612" height="408" loading="lazy" decoding="async" alt="A herd of Asian elephants crossing a shallow river"></div>
+                <div class="island__panel-body">
+                  <span class="tag">North central · The Gathering</span>
+                  <h3>Minneriya National Park</h3>
+                  <p>Between July and October, hundreds of elephants converge on the ancient Minneriya tank in the largest gathering of Asian elephants anywhere.</p>
+                  <p class="mono">300+ elephants · Jul–Oct</p>
+                  <a class="link-arrow" href="introduction.html#minneriya">Visit Minneriya <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                </div>
+              </article>
+              <article data-park-panel="hikkaduwa" hidden>
+                <div class="island__panel-media"><img src="assets/img/hikkaduwa-reef-sm.jpg" width="760" height="458" loading="lazy" decoding="async" alt="An anemonefish among soft corals on a reef"></div>
+                <div class="island__panel-body">
+                  <span class="tag">South-west coast · Marine</span>
+                  <h3>Hikkaduwa Marine Park</h3>
+                  <p>One of only two marine national parks in the country: a shallow fringing reef shared by sea turtles and reef fish.</p>
+                  <p class="mono">60+ coral species · National park since 2002</p>
+                  <a class="link-arrow" href="introduction.html#hikkaduwa">Dive into Hikkaduwa <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                </div>
+              </article>
+              <article data-park-panel="dwc" hidden>
+                <div class="island__panel-media"><img src="assets/img/dwc-building-sm.jpg" width="760" height="507" loading="lazy" decoding="async" alt="The modern white headquarters building in Colombo"></div>
+                <div class="island__panel-body">
+                  <span class="tag">Colombo · Headquarters</span>
+                  <h3>Department of Wildlife Conservation</h3>
+                  <p>The government department responsible for Sri Lanka's national parks, sanctuaries and the protection of its wildlife.</p>
+                  <p class="mono">Research · Enforcement · Education</p>
+                  <a class="link-arrow" href="department.html">Meet the Department <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                </div>
+              </article>
+            </div>
+            <ul class="island__list" aria-label="Choose a location">
+              <li><button class="chip" type="button" data-park-select="yala">Yala</button></li>
+              <li><button class="chip" type="button" data-park-select="wilpattu">Wilpattu</button></li>
+              <li><button class="chip" type="button" data-park-select="kumana">Kumana</button></li>
+              <li><button class="chip" type="button" data-park-select="horton">Horton Plains</button></li>
+              <li><button class="chip" type="button" data-park-select="minneriya">Minneriya</button></li>
+              <li><button class="chip" type="button" data-park-select="hikkaduwa">Hikkaduwa</button></li>
+              <li><button class="chip" type="button" data-park-select="dwc">DWC</button></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper2" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div class="flow" data-reveal>
+            <p class="eyebrow">Key projects</p>
+            <h2 id="projects-title">Three species. <em>Three promises.</em></h2>
+          </div>
+          <p class="lede" data-reveal>Our flagship initiatives each focus on one group of animals, and on the people whose daily lives decide their future.</p>
+        </div>
+        <div class="cards" data-stagger>
+          <article class="card card--link" data-reveal>
+            <span class="tag tag--light card__index">01 · Big cats</span>
+            <div class="card__media"><img src="assets/img/leopard-prowl-sm.jpg" width="760" height="413" loading="lazy" decoding="async" alt="A leopard walking through long grass"></div>
+            <div class="card__body">
+              <h3>Project Leopard Guardian</h3>
+              <p>Supporting camera-trap monitoring and village early-warning networks, so that leopards living outside protected areas and the farmers beside them can both stay safe.</p>
+              <div class="card__foot"><a class="link-arrow stretched" href="sl_leopard.html">Read about leopards <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+            </div>
+          </article>
+          <article class="card card--link" data-reveal>
+            <span class="tag tag--light card__index">02 · Marine</span>
+            <div class="card__media"><img src="assets/img/leatherback-turtle-sm.jpg" width="760" height="507" loading="lazy" decoding="async" alt="A leatherback turtle on a sandy beach"></div>
+            <div class="card__body">
+              <h3>Project Turtle Haven</h3>
+              <p>Protecting nesting beaches on the southern coast through night patrols, light-pollution awareness and hatchery partnerships that put hatchlings in the sea, not on the market.</p>
+              <div class="card__foot"><a class="link-arrow stretched" href="introduction.html#hikkaduwa">Explore marine life <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+            </div>
+          </article>
+          <article class="card card--link" data-reveal>
+            <span class="tag tag--light card__index">03 · Birds</span>
+            <div class="card__media"><img src="assets/img/bee-eaters-sm.jpg" width="760" height="449" loading="lazy" decoding="async" alt="Green bee-eaters perched together on a branch"></div>
+            <div class="card__body">
+              <h3>Project Avian Sanctuary</h3>
+              <p>Restoring wetland edges and forest corridors used by resident and migratory birds, and training young birders to survey the species that depend on them.</p>
+              <div class="card__foot"><a class="link-arrow stretched" href="animals_in_srilanka.html#guide">Browse the birds <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-band" aria-labelledby="vision-title">
+      <div class="quote-band__bg" data-parallax="0.12"><img src="assets/img/egrets.jpg" srcset="assets/img/egrets-sm.jpg 760w, assets/img/egrets.jpg 1800w" sizes="100vw" width="1800" height="1154" loading="lazy" decoding="async" alt=""></div>
+      <div class="container">
+        <h2 id="vision-title" class="visually-hidden">Our vision</h2>
+        <blockquote data-reveal>
+          <p>A world where wildlife thrives in its natural habitat, free from the threat of extinction, living alongside the people who share its land.</p>
+          <cite>Our vision</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="objectives-title">
+      <div class="container">
+        <div class="split split--top">
+          <div class="flow" data-reveal>
+            <p class="eyebrow">Key objectives</p>
+            <h2 id="objectives-title">What we set out <em>to do.</em></h2>
+            <p class="lede">Three commitments guide every page of this site and every project we support.</p>
+          </div>
+          <ol class="numbered" data-stagger>
+            <li data-reveal><div><h3>Protect</h3><p>Preserve and protect endangered species and the habitats they cannot survive without.</p></div></li>
+            <li data-reveal><div><h3>Educate</h3><p>Raise awareness of why biodiversity matters, and how ordinary choices help or harm it.</p></div></li>
+            <li data-reveal><div><h3>Collaborate</h3><p>Work with local communities, government and organisations to put sustainable conservation into practice.</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper2" aria-labelledby="explore-title">
+      <div class="container container--wide">
+        <div class="section-head center" data-reveal>
+          <p class="eyebrow">Start exploring</p>
+          <h2 id="explore-title">Choose your <em>path.</em></h2>
+        </div>
+        <div class="bento" data-stagger>
+          <a class="tile tile--lg" href="introduction.html" data-reveal>
+            <img src="assets/img/stag-sunset.jpg" srcset="assets/img/stag-sunset-sm.jpg 760w, assets/img/stag-sunset.jpg 1800w" sizes="(min-width: 1000px) 66vw, 100vw" width="1800" height="1200" loading="lazy" decoding="async" alt="">
+            <span class="tile__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
+            <span class="mono">01 · Introduction</span>
+            <h3>A tapestry of landscapes</h3>
+            <p>Highland plains, coral reefs and the great elephant gathering.</p>
+          </a>
+          <a class="tile" href="sl_leopard.html" data-reveal>
+            <img src="assets/img/leopard-face-sm.jpg" width="760" height="473" loading="lazy" decoding="async" alt="">
+            <span class="tile__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
+            <span class="mono">02 · Leopards</span>
+            <h3>Stealth &amp; splendour</h3>
+          </a>
+          <a class="tile" href="animals_in_srilanka.html" data-reveal>
+            <img src="assets/img/blue-magpie-sm.jpg" width="760" height="507" loading="lazy" decoding="async" alt="">
+            <span class="tile__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
+            <span class="mono">03 · Animals</span>
+            <h3>The field guide</h3>
+          </a>
+          <a class="tile" href="yala.html" data-reveal>
+            <img src="assets/img/sloth-bear-sm.jpg" width="760" height="507" loading="lazy" decoding="async" alt="">
+            <span class="tile__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
+            <span class="mono">04 · Yala</span>
+            <h3>Land of the leopard</h3>
+          </a>
+          <a class="tile" href="wilpattu.html" data-reveal>
+            <img src="assets/img/wilpattu-track-sm.jpg" width="760" height="521" loading="lazy" decoding="async" alt="">
+            <span class="tile__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
+            <span class="mono">05 · Wilpattu</span>
+            <h3>Land of lakes</h3>
+          </a>
+          <a class="tile" href="department.html" data-reveal>
+            <img src="assets/img/forest-stream-sm.jpg" width="760" height="579" loading="lazy" decoding="async" alt="">
+            <span class="tile__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
+            <span class="mono">06 · The Department</span>
+            <h3>Guardians of the wild</h3>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-cta">
+        <div class="flow">
+          <p class="eyebrow">Field notes</p>
+          <h2>Stories from the wild, <em>once a month.</em></h2>
+        </div>
+        <form class="newsletter" data-newsletter novalidate>
+          <label class="visually-hidden" for="nl-email">Email address</label>
+          <div class="newsletter__row">
+            <input id="nl-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+            <button class="btn" type="submit">Subscribe</button>
+          </div>
+          <small>Sightings, conservation news and park guides. No spam, unsubscribe any time.</small>
+          <p class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Wildlife in Sri Lanka home page">
+            <img src="assets/logo.svg" alt="" width="40" height="40">
+            <span class="brand__text"><span class="brand__name" style="color:var(--on-dark)">Wildlife</span><span class="brand__sub">in Sri Lanka</span></span>
+          </a>
+          <p>Raising awareness of the island's extraordinary wildlife and the people working to protect it.</p>
+          <div class="socials">
+            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2.5A4.5 4.5 0 0 0 8 7.5V10H5.5v4H8v7h4v-7h3l.5-4H12V8a1 1 0 0 1 1-1h2z"/></svg></a>
+            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+            <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h4.5L20 20h-4.5zM20 4l-6.6 7.2M4 20l6.6-7.2"/></svg></a>
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V17M8 7.5v.01M12 17v-6.5M12 13.5a2.5 2.5 0 0 1 5 0V17"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="introduction.html">Introduction</a></li>
+            <li><a href="animals_in_srilanka.html">Animals of Sri Lanka</a></li>
+            <li><a href="sl_leopard.html">Sri Lankan leopards</a></li>
+            <li><a href="department.html">About the Department</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>National parks</h3>
+          <ul>
+            <li><a href="yala.html">Yala</a></li>
+            <li><a href="wilpattu.html">Wilpattu</a></li>
+            <li><a href="introduction.html#horton">Horton Plains</a></li>
+            <li><a href="introduction.html#hikkaduwa">Hikkaduwa Marine</a></li>
+            <li><a href="introduction.html#minneriya">Minneriya</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Resources</h3>
+          <ul>
+            <li><a href="https://www.dwc.gov.lk/" target="_blank" rel="noopener noreferrer">Dept. of Wildlife Conservation ↗</a></li>
+            <li><a href="https://www.iucnredlist.org/" target="_blank" rel="noopener noreferrer">IUCN Red List ↗</a></li>
+            <li><a href="https://www.worldwildlife.org/" target="_blank" rel="noopener noreferrer">World Wildlife Fund ↗</a></li>
+            <li><a href="https://www.panthera.org/" target="_blank" rel="noopener noreferrer">Panthera ↗</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <p class="footer-wordmark" aria-hidden="true">Sri Lanka</p>
+    <div class="container footer-bottom">
+      <span>© <span data-year>2025</span> Wildlife in Sri Lanka. A student web design project.</span>
+      <a class="back-to-top" href="#top">Back to top <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+    </div>
+  </footer>
 </body>
 </html>

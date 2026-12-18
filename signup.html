@@ -1,165 +1,120 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB" class="no-js">
 <head>
-  <meta charset="UTF-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sign In & Sign Up</title>
-  <link rel="stylesheet" href="./style_2.css" />
-
-  <!--- Social Media Icons Link -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-
-  <!-- Add Favicon -->
-  <link rel="icon" href="./Images/logoico.ico" type="icon/ico">
-  <link rel="shortcut icon" href="./Images/logoico.ico" type="icon/ico">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in or join | Wildlife in Sri Lanka</title>
+  <meta name="description" content="Sign in or create a free account to join the Wildlife in Sri Lanka community.">
+  <meta name="theme-color" content="#0b120e">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Instrument+Sans:wght@400..600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/auth.js" defer></script>
 </head>
-
 <body>
-  <main>
-    <div class="box">
-      <div class="inner-box">
-        <div class="forms-wrap">
-          <form action="index.html" autocomplete="off" class="sign-in-form">
-
-            <div class="heading">
-              <h2>Welcome Back</h2>
-              <h6>Not registered yet?</h6>
-              <a href="#" class="toggle">Sign up</a>
-            </div>
-
-            <div class="actual-form">
-              <div class="input-wrap">
-                <input type="text" minlength="4" class="input-field" autocomplete="off" required />
-                <label>Name</label>
-              </div>
-
-              <div class="input-wrap">
-                <input type="password" minlength="4" class="input-field" autocomplete="off" required />
-                <label>Password</label>
-              </div>
-
-              <input type="submit" value="Sign In" class="sign-btn" />
-
-              <p class="text">
-                Forgotten your password or your login details?
-                <a href="#">Get help</a> signing in
-              </p>
-            </div>
-          </form>
-
-          <form action="index.html" autocomplete="off" class="sign-up-form">
-
-            <div class="heading">
-              <h2>Get Started</h2>
-              <h6>Already have an account?</h6>
-              <a href="#" class="toggle">Sign in</a>
-            </div>
-
-            <div class="actual-form">
-              <div class="input-wrap">
-                <input type="text" minlength="4" class="input-field" autocomplete="off" required />
-                <label>Name</label>
-              </div>
-
-              <div class="input-wrap">
-                <input type="email" class="input-field" autocomplete="off" required />
-                <label>Email</label>
-              </div>
-
-              <div class="input-wrap">
-                <input type="password" minlength="4" class="input-field" autocomplete="off" required />
-                <label>Password</label>
-              </div>
-
-              <input type="submit" value="Sign Up" class="sign-btn" />
-
-              <p class="text">
-                By signing up, I agree to the
-                <a href="#">Terms of Services</a> and
-                <a href="#">Privacy Policy</a>
-              </p>
-            </div>
-          </form>
-        </div>
-
-        <div class="carousel">
-          <div class="images-wrapper">
-            <img src="./img/image1.png" class="image img-1 show" alt="" />
-            <img src="./img/image2.png" class="image img-2" alt="" />
-            <img src="./img/image3.png" class="image img-3" alt="" />
-          </div>
-
-          <div class="text-slider">
-            <div class="text-wrap">
-              <div class="text-group">
-                <h2>Preserving Nature's Legacy.</h2>
-                <h2>Protecting Habitats.</h2>
-                <h2>Securing Futures.</h2>
-              </div>
-            </div>
-
-            <div class="bullets">
-              <span class="active" data-value="1"></span>
-              <span data-value="2"></span>
-              <span data-value="3"></span>
-            </div>
-          </div>
-        </div>
-      </div>
+  <a class="skip-link" href="#main">Skip to form</a>
+  <div class="auth" data-auth>
+    <div class="auth__top">
+      <a class="brand" href="index.html" aria-label="Wildlife in Sri Lanka home page">
+        <img src="assets/logo.svg" alt="" width="40" height="40">
+        <span class="brand__text"><span class="brand__name">Wildlife</span><span class="brand__sub">in Sri Lanka</span></span>
+      </a>
+      <a class="back" href="index.html">← Back to site</a>
     </div>
-  </main>
 
-  <!-- Javascript file -->
-  <script src="./script.js"></script>
-  <script src="//unpkg.com/alpinejs" defer></script>
-</body>
+    <aside class="auth__visual" aria-hidden="true">
+      <img class="is-active" src="assets/img/leopard-face.jpg" width="1525" height="950" alt="" fetchpriority="high">
+      <img src="assets/img/peacock-display.jpg" width="910" height="556" alt="" loading="lazy">
+      <img src="assets/img/elephants-river.jpg" width="612" height="408" alt="" loading="lazy">
+      <span></span>
+      <div>
+        <p class="eyebrow" style="color:var(--amber)">Join the community</p>
+        <p class="auth__slogans" style="margin-top:1rem">
+          <span class="is-active">Preserving nature's legacy.</span>
+          <span>Protecting habitats.</span>
+          <span>Securing futures.</span>
+        </p>
+      </div>
+    </aside>
 
-<!-- Footer -->  
+    <main class="auth__panel" id="main">
+      <div class="auth__box">
+        <div class="segmented" role="tablist" aria-label="Account" data-active="signin">
+          <span class="segmented__thumb" aria-hidden="true"></span>
+          <button type="button" role="tab" data-tab="signin" id="tab-signin" aria-controls="signin-panel" aria-selected="true">Sign in</button>
+          <button type="button" role="tab" data-tab="signup" id="tab-signup" aria-controls="signup-panel" aria-selected="false" tabindex="-1">Create account</button>
+        </div>
 
-<footer>
-  <section class="footer">
-      <section class="row-socials">
-          <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">
-              <i class="fab fa-facebook-square"></i></a>
+        <section id="signin-panel" role="tabpanel" aria-labelledby="tab-signin">
+          <form id="signin-form" novalidate>
+            <h1>Welcome back</h1>
+            <p>Not registered yet? <a href="#signup" data-switch="signup">Create a free account</a>.</p>
+            <div class="form-grid">
+              <div class="field">
+                <label for="si-email">Email address</label>
+                <input id="si-email" name="email" type="email" autocomplete="username" required aria-describedby="si-email-err">
+                <span class="field__error" id="si-email-err"></span>
+              </div>
+              <div class="field field--pw">
+                <label for="si-password">Password</label>
+                <input id="si-password" name="password" type="password" autocomplete="current-password" required aria-describedby="si-password-err">
+                <button class="pw-toggle" type="button" aria-label="Show password" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button>
+                <span class="field__error" id="si-password-err"></span>
+              </div>
+            </div>
+            <button class="btn btn--dark" type="submit">Sign in</button>
+            <p class="form-status" aria-live="polite" style="margin-top:1rem"></p>
+          </form>
+        </section>
 
-          <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">
-              <i class="fa-brands fa-instagram"></i></a>
+        <section id="signup-panel" role="tabpanel" aria-labelledby="tab-signup" hidden>
+          <form id="signup-form" novalidate>
+            <h1>Get started</h1>
+            <p>Already have an account? <a href="#" data-switch="signin">Sign in</a>.</p>
+            <div class="form-grid">
+              <div class="field">
+                <label for="su-name">Full name</label>
+                <input id="su-name" name="name" type="text" autocomplete="name" required aria-describedby="su-name-err">
+                <span class="field__error" id="su-name-err"></span>
+              </div>
+              <div class="field">
+                <label for="su-email">Email address</label>
+                <input id="su-email" name="email" type="email" autocomplete="email" required aria-describedby="su-email-err">
+                <span class="field__error" id="su-email-err"></span>
+              </div>
+              <div class="field field--pw">
+                <label for="su-password">Password</label>
+                <input id="su-password" name="password" type="password" autocomplete="new-password" minlength="8" required aria-describedby="su-strength su-password-err">
+                <button class="pw-toggle" type="button" aria-label="Show password" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button>
+                <span class="field__error" id="su-password-err"></span>
+              </div>
+              <div>
+                <div class="strength" aria-hidden="true"><i></i></div>
+                <p class="field__hint" id="su-strength" aria-live="polite" style="margin-top:.35rem"></p>
+              </div>
+              <div class="field">
+                <label style="display:flex;gap:.6rem;align-items:flex-start;font-weight:400;font-size:.88rem;color:var(--text-muted)">
+                  <input name="terms" type="checkbox" required style="width:18px;min-height:18px;margin-top:.2rem;accent-color:var(--forest-900)" aria-describedby="su-terms-err">
+                  I agree to use this demo responsibly and understand my details stay in this browser.
+                </label>
+                <span class="field__error" id="su-terms-err"></span>
+              </div>
+            </div>
+            <button class="btn btn--dark" type="submit">Create account</button>
+            <p class="form-status" aria-live="polite" style="margin-top:1rem"></p>
+          </form>
+        </section>
 
-          <a href="https://www.x.com" target="_blank" rel="noopener noreferrer">
-              <i class="fa-brands fa-square-x-twitter"></i></a>
-
-          <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">
-              <i class="fa-brands fa-linkedin"></i></a>
-      </section>
-      
-      <section class="row-links">
-          <ul>
-              <li><a href="index.html">Home</a></li>
-              <li><a href="services">Our Services</a></li>
-              <li><a href="department.html">About Us</a></li>
-              <li><a href="tos">Terms & Conditions</a></li>
-              <li><a href="#">Contact Us</a></li>
-          </ul>
-      </section>
-
-<!--- Newsletter --->
-      
-  <div class="container">
-
-    <h2 id="newltr-hd">Subscribe to Our Newsletter</h2>
-
-      <form x-data="newsletterForm()" x-on:submit.prevent="subscribe">
-        <input type="text" placeholder="Enter Email address" x-model="email" required>
-        <input type="submit" value="Subscribe">
-      </form>
-
+        <p class="demo-note"><strong>How accounts work:</strong> this is a static student site, so accounts are stored only in your browser. Passwords are salted and hashed (SHA-256) and never saved as plain text.</p>
+      </div>
+    </main>
   </div>
-      
-      <section class="row">
-          &copy; 2024 Wildlife in Sri Lanka. All rights reserved. 
-      </section>
-  </section>
-
-</footer>
+</body>
 </html>

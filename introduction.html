@@ -1,329 +1,335 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB" class="no-js">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sri Lankan Wildlife Introduction</title>
-
-    <!--- Social Media Icons Link -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-
-    <!-- Add Favicon -->
-    <link rel="icon" href="./Images/logoico.ico" type="icon/ico">
-    <link rel="shortcut icon" href="./Images/logoico.ico" type="icon/ico">
-
-    <link href="./styles.css" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Introduction: A tapestry of nature | Wildlife in Sri Lanka</title>
+  <meta name="description" content="From the misty Horton Plains to Hikkaduwa's coral reef and the elephant gathering at Minneriya: an introduction to Sri Lanka's varied wildlife landscapes.">
+  <meta name="theme-color" content="#0b120e">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Introduction: A tapestry of nature | Wildlife in Sri Lanka">
+  <meta property="og:description" content="From the misty Horton Plains to Hikkaduwa's coral reef and the elephant gathering at Minneriya: an introduction to Sri Lanka's varied wildlife landscapes.">
+  <meta property="og:image" content="assets/img/stag-sunset.jpg">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Instrument+Sans:wght@400..600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
 </head>
-<body>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"></div>
 
-    <header id="header">
-        <!--adding the logo-->
-      
-       <!--Navigation Bar--> 
-       <section class="logo">
-           <a href="./index.html"><img class="logo" src="./Images/logopng-removebg.png" alt="w-logo" width="100px"></a>
-       </section>
-       
-       <nav>
-        <ul class="navlinks">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="introduction.html">Sri Lankan Wildlife Introduction</a></li>
-            <li><a href="department.html">Department of Wildlife Conservation</a></li>
-            <li><a href="sl_leopard.html">Sri Lankan Leopards</a></li>
-            <li><a href="animals_in_srilanka.html">Animals in Sri Lanka</a></li>
+  <header class="site-header">
+    <div class="container container--wide site-header__inner">
+      <a class="brand" href="index.html" aria-label="Wildlife in Sri Lanka home page">
+        <img src="assets/logo.svg" alt="" width="40" height="40">
+        <span class="brand__text"><span class="brand__name">Wildlife</span><span class="brand__sub">in Sri Lanka</span></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="introduction.html">Introduction</a></li>
+          <li><a href="animals_in_srilanka.html">Animals</a></li>
+          <li><a href="sl_leopard.html">Leopards</a></li>
+          <li><a href="department.html">The Department</a></li>
+          <li><a href="contact.html">Contact</a></li>
         </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn--sm btn--ghost" href="signup.html">Sign in</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu"><span></span></button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-nav" id="mobile-nav">
+    <nav aria-label="Mobile">
+      <ol>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="introduction.html">Introduction</a></li>
+        <li><a href="animals_in_srilanka.html">Animals</a></li>
+        <li><a href="sl_leopard.html">Leopards</a></li>
+        <li><a href="department.html">The Department</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="signup.html">Sign in</a></li>
+      </ol>
+      <div class="mobile-nav__foot"><span class="mono">7.8731° N · 80.7718° E</span><span>Protecting the island's wild heart</span></div>
     </nav>
-    <a class="contact" a href="signup.html" ><button>Login</button></a>
-        <section class="menubtn">
-            <input type="checkbox" role="button" aria-label="Display The Menu" class="menu">
-        </section>
-        <section class="dropdown_menu">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="introduction.html">Sri Lankan Wildlife Introduction</a></li>
-            <li><a href="department.html">Department of Wildlife Conservation</a></li>
-            <li><a href="sl_leopard.html">Sri Lankan Leopards</a></li>
-            <li><a href="animals_in_srilanka.html">Animals in Sri Lanka</a></li>
-            <li><a href="signup.html">Login</a></li>
-        </section>
-           <script>
-               const menu_btn = document.querySelector('.menubtn')
-               const menubtnICON = document.querySelector('.menu_btn input')
-               const dropmenu = document.querySelector('.dropdown_menu')
-    
-               menu_btn.onclick = function(){
-                   dropmenu.classList.toggle('open')
-                   const isOpen = dropmenu.classList.contains('open')
-               }
-           </script>
-      </header>
-
-<main>
-
-    <!-- Hero Banner -->
-<section class="intro-banner">
-    <section class="intro-banner">
-        <h1>A Tapestry of Nature: Sri Lanka's Varied Wildlife Landscapes</h1>
-    </section>
-</section>
-
-<div x-data="{
-    otherWildlifeParks: {},
-    editingOtherWildlifeParks: false,
-    fetchOtherWildlifeParksData: async function() {
-        const response = await fetch('./introduction.json');
-        const data = await response.json();
-        this.otherWildlifeParks = data.otherWildlifeParks;
-        // Retrieve data from local storage if available
-        const storedOtherWildlifeParks = localStorage.getItem('otherWildlifeParks');
-        if (storedOtherWildlifeParks) {
-            this.otherWildlifeParks = JSON.parse(storedOtherWildlifeParks);
-        }
-    },
-    editOtherWildlifeParks: function() {
-        this.editingOtherWildlifeParks = true;
-    },
-    saveOtherWildlifeParks: function() {
-        localStorage.setItem('otherWildlifeParks', JSON.stringify(this.otherWildlifeParks));
-        this.editingOtherWildlifeParks = false;
-    }
-}" x-init="fetchOtherWildlifeParksData">
-    <h1 id="main-t-intro" x-text="otherWildlifeParks.title" x-show="!editingOtherWildlifeParks"></h1>
-    <textarea id="main-t-intro" x-model="otherWildlifeParks.title" x-show="editingOtherWildlifeParks"></textarea>
-    <p id="main-t-p" x-text="otherWildlifeParks.content" x-show="!editingOtherWildlifeParks"></p>
-    <textarea id="main-t-p" x-model="otherWildlifeParks.content" x-show="editingOtherWildlifeParks"></textarea>
-    <button @click="editOtherWildlifeParks" x-show="!editingOtherWildlifeParks">Edit</button>
-    <button @click="saveOtherWildlifeParks" x-show="editingOtherWildlifeParks">Save</button>
-</div>
-
-<!-- Parks Section -->
-
-<!--- Park 01 --->
-<div x-data="{
-    parkSection1: {},
-    editingParkSection1: false,
-    fetchParkSection1Data: async function() {
-        const response = await fetch('./introduction.json');
-        const data = await response.json();
-        this.parkSection1 = data.parkSection1;
-        // Retrieve data from local storage if available
-        const storedParkSection1 = localStorage.getItem('parkSection1');
-        if (storedParkSection1) {
-            this.parkSection1 = JSON.parse(storedParkSection1);
-        }
-    },
-    editParkSection1: function() {
-        this.editingParkSection1 = true;
-    },
-    saveParkSection1: function() {
-        localStorage.setItem('parkSection1', JSON.stringify(this.parkSection1));
-        this.editingParkSection1 = false;
-    }
-}" x-init="fetchParkSection1Data">
-    <section class="park-section1">
-        <h2 id="park1-title" x-text="parkSection1.title" x-show="!editingParkSection1"></h2>
-        <textarea id="park1-title" x-model="parkSection1.title" x-show="editingParkSection1"></textarea>
-        
-        <p class="park-description1" x-html="parkSection1.description" x-show="!editingParkSection1"></p>
-        <textarea class="park-description1" x-model="parkSection1.description" x-show="editingParkSection1"></textarea>
-
-        <section class="map-container1">
-            <iframe x-bind:src="parkSection1.mapSrc" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-        </section>
-        
-        <section class="image-gallery1">
-            <template x-for="image in parkSection1.images" :key="image.id">
-                <img :src="image.src" :alt="image.alt">
-            </template>
-        </section>        
-
-        <button @click="editParkSection1" x-show="!editingParkSection1">Edit</button>
-        <button @click="saveParkSection1" x-show="editingParkSection1">Save</button>
-    </section>
-</div>
-
-<!--- Park 02 --->
-<div x-data="{
-    parkSection2: {},
-    editingParkSection2: false,
-    fetchParkSection2Data: async function() {
-        const response = await fetch('./introduction.json');
-        const data = await response.json();
-        this.parkSection2 = data.parkSection2;
-        // Retrieve data from local storage if available
-        const storedParkSection2 = localStorage.getItem('parkSection2');
-        if (storedParkSection2) {
-            this.parkSection2 = JSON.parse(storedParkSection2);
-        }
-    },
-    editParkSection2: function() {
-        this.editingParkSection2 = true;
-    },
-    saveParkSection2: function() {
-        localStorage.setItem('parkSection2', JSON.stringify(this.parkSection2));
-        this.editingParkSection2 = false;
-    }
-}" x-init="fetchParkSection2Data">
-    <section class="park-section2">
-        <h2 id="park2-title" x-text="parkSection2.title" x-show="!editingParkSection2"></h2>
-        <textarea id="park2-title" x-model="parkSection2.title" x-show="editingParkSection2"></textarea>
-        
-        <p class="park-description2" x-html="parkSection2.description" x-show="!editingParkSection2"></p>
-        <textarea class="park-description2" x-model="parkSection2.description" x-show="editingParkSection2"></textarea>
-
-        <section class="map-container2">
-            <iframe x-bind:src="parkSection2.mapSrc" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-        </section>
-        
-        <section class="image-gallery2">
-            <template x-for="image in parkSection2.images" :key="image.id">
-                <img :src="image.src" :alt="image.alt">
-            </template>
-        </section>        
-
-        <button @click="editParkSection2" x-show="!editingParkSection2">Edit</button>
-        <button @click="saveParkSection2" x-show="editingParkSection2">Save</button>
-    </section>
-</div>
-
-<!--- Park 03 --->
-<div x-data="{
-    parkSection3: {},
-    editingParkSection3: false,
-    fetchParkSection3Data: async function() {
-        const response = await fetch('./introduction.json');
-        const data = await response.json();
-        this.parkSection3 = data.parkSection3;
-        // Retrieve data from local storage if available
-        const storedParkSection3 = localStorage.getItem('parkSection3');
-        if (storedParkSection3) {
-            this.parkSection3 = JSON.parse(storedParkSection3);
-        }
-    },
-    editParkSection3: function() {
-        this.editingParkSection3 = true;
-    },
-    saveParkSection3: function() {
-        localStorage.setItem('parkSection3', JSON.stringify(this.parkSection3));
-        this.editingParkSection3 = false;
-    }
-}" x-init="fetchParkSection3Data">
-    <section class="park-section3">
-        <h2 id="park3-title" x-text="parkSection3.title" x-show="!editingParkSection3"></h2>
-        <textarea id="park3-title" x-model="parkSection3.title" x-show="editingParkSection3"></textarea>
-        
-        <p class="park-description3" x-html="parkSection3.description" x-show="!editingParkSection3"></p>
-        <textarea class="park-description3" x-model="parkSection3.description" x-show="editingParkSection3"></textarea>
-
-        <section class="map-container3">
-            <iframe x-bind:src="parkSection3.mapSrc" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-        </section>
-        
-        <section class="image-gallery3">
-            <template x-for="image in parkSection3.images" :key="image.id">
-                <img :src="image.src" :alt="image.alt">
-            </template>
-        </section>        
-
-        <button @click="editParkSection3" x-show="!editingParkSection3">Edit</button>
-        <button @click="saveParkSection3" x-show="editingParkSection3">Save</button>
-    </section>
-</div>
-
-<!-- Wildlife Summary Table -->
-
-<table>
-    <caption>Summary of Common Wildlife Across Three Parks:</caption>
-    <thead>
-        <tr>
-            <th>Animal Name</th>
-            <th>Interesting Facts</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>Sambar Deer (Rusa unicolor)</td>
-            <td>The Sambar Deer is one of the largest deer species and is native to the Indian subcontinent, Southeast Asia, and parts of China.</td>
-        </tr>
-        <tr>
-            <td>Leatherback Sea Turtle <br>(Dermochelys coriacea)</br></td>
-            <td>The leatherback sea turtle is the largest living marine turtle and is known for its unique leathery shell. It has a global distribution and is a migratory species that travels vast distances across oceans.</td>
-        </tr>
-        <tr>
-            <td>Grey Langurs (Semnopithecus)</td>
-            <td>Grey langurs, belonging to the genus Semnopithecus, are Old World monkeys found in South and Southeast Asia. They are known for their distinctive appearance and social behavior, often living in groups called troops.</td>
-        </tr>
-    </tbody>
-</table>
-
-<section class="table-imgs">
-    <img src="./Images/table_deer.jpg" alt="Sambar Deer">
-    <img src="./Images/table_turtle.jpg" alt="Leatherback Sea Turtle">
-    <img src="./Images/table_langur.jpg" alt="Grey Langurs">
-</section>
-
-</main>
-
-<!-- Footer -->  
-
-<footer>
-    <section class="footer">
-        <section class="row-socials">
-            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">
-                <i class="fab fa-facebook-square"></i></a>
-
-            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">
-                <i class="fa-brands fa-instagram"></i></a>
-
-            <a href="https://www.x.com" target="_blank" rel="noopener noreferrer">
-                <i class="fa-brands fa-square-x-twitter"></i></a>
-
-            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">
-                <i class="fa-brands fa-linkedin"></i></a>
-        </section>
-        
-        <section class="row-links">
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="services">Our Services</a></li>
-                <li><a href="department.html">About Us</a></li>
-                <li><a href="tos">Terms & Conditions</a></li>
-                <li><a href="#">Contact Us</a></li>
-            </ul>
-        </section>
-
-<!--- Newsletter --->
-      
-<div class="container">
-
-    <h2 id="newltr-hd">Subscribe to Our Newsletter</h2>
-
-      <form x-data="newsletterForm()" x-on:submit.prevent="subscribe">
-        <input type="text" placeholder="Enter Email address" x-model="email" required>
-        <input type="submit" value="Subscribe">
-      </form>
-
   </div>
-        
-        <section class="row">
-            &copy; 2023 Wildlife in Sri Lanka. All rights reserved. 
-        </section>
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="page-hero__media">
+        <img src="assets/img/stag-sunset.jpg" srcset="assets/img/stag-sunset-sm.jpg 760w, assets/img/stag-sunset.jpg 1800w" sizes="100vw" width="1800" height="1200" alt="The silhouette of an antlered stag against an amber sunset" fetchpriority="high" decoding="async">
+      </div>
+      <div class="container">
+        <div class="page-hero__content">
+          <ol class="breadcrumb fade-up" style="--d:.1s" aria-label="Breadcrumb"><li><a href="index.html">Home</a></li><li aria-current="page">Introduction</li></ol>
+          <p class="eyebrow fade-up" style="--d:.2s">Sri Lankan wildlife · An introduction</p>
+          <h1 id="page-title" class="reveal-lines"><span class="line"><span style="--i:0">A tapestry</span></span><span class="line"><span style="--i:1">of <em>nature.</em></span></span></h1>
+          <p class="fade-up" style="--d:.7s">Sri Lanka's varied wildlife landscapes, from the cool "Roof of the Island" to sunlit coral gardens and an ancient reservoir where elephants gather by the hundred.</p>
+        </div>
+      </div>
+      <span class="page-hero__caption">Photographed at dusk · Central Sri Lanka</span>
     </section>
 
-<!-- Department of Wildlife Conservation, Sri Lanka -->
-<!-- https://www.dwc.gov.lk/ -->
+    <nav class="toc" aria-label="On this page" data-toc>
+      <div class="container">
+        <ol>
+          <li><a href="#overview"><span>01</span>Overview</a></li>
+          <li><a href="#horton"><span>02</span>Horton Plains</a></li>
+          <li><a href="#hikkaduwa"><span>03</span>Hikkaduwa</a></li>
+          <li><a href="#minneriya"><span>04</span>Minneriya</a></li>
+          <li><a href="#wildlife"><span>05</span>Common wildlife</a></li>
+        </ol>
+      </div>
+    </nav>
 
-<!-- Sri Lanka Tourism -->
-<!-- https://www.tourism.lk/ -->
+    <section class="section" id="overview" aria-labelledby="overview-title">
+      <div class="container">
+        <div class="split split--wide-left split--top">
+          <div class="flow" data-reveal>
+            <p class="eyebrow">Beyond the famous parks</p>
+            <h2 id="overview-title">Other wildlife parks <em>worth the journey.</em></h2>
+            <p class="lede dropcap">Beyond the headline safaris, Sri Lanka's lesser-known parks each offer a distinct and enriching experience: hidden treasures that showcase the country's diverse ecosystems and its reputation for extraordinary biodiversity.</p>
+            <p>Whether you venture into the cloud forests of the central highlands, snorkel a reef on the southern coast or watch elephants gather at a reservoir built by ancient kings, these quieter sanctuaries promise an intimate, off-the-beaten-path connection with nature. Here are three to start with.</p>
+          </div>
+          <div class="stats" data-stagger style="grid-template-columns:1fr 1fr">
+            <div class="stat" data-reveal><p class="stat__num">2,100<sup>m</sup></p><p class="stat__label">Horton Plains above sea level</p></div>
+            <div class="stat" data-reveal><p class="stat__num">60<sup>+</sup></p><p class="stat__label">coral species at Hikkaduwa</p></div>
+            <div class="stat" data-reveal><p class="stat__num">300<sup>+</sup></p><p class="stat__label">elephants at Minneriya</p></div>
+            <div class="stat" data-reveal><p class="stat__num">3</p><p class="stat__label">ecosystems: montane, marine &amp; dry zone</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<!-- The Biodiversity Secretariat, Ministry of Environment, Sri Lanka -->
-<!-- http://www.biodiversitysrilanka.org/ -->
+    <div class="section--paper2">
+      <div class="container">
 
-<!-- Sri Lanka Wildlife Conservation Society -->
-<!-- https://www.slwcs.org/ -->
-    
-</footer>
+        <article class="chapter" id="horton" aria-labelledby="horton-title">
+          <header class="chapter__head" data-reveal>
+            <span class="chapter__num" aria-hidden="true">01</span>
+            <div class="flow" style="--flow:.6rem"><p class="eyebrow">Central highlands</p><h2 id="horton-title">Horton Plains <em>National Park</em></h2></div>
+            <span class="tag">Montane · Cloud forest</span>
+          </header>
+          <div class="chapter__body">
+            <div class="prose" data-reveal>
+              <p class="lede">Rising to 2,100 metres in Sri Lanka's central highlands, Horton Plains has earned its nickname: the "Roof of the Island".</p>
+              <p>A harmonious blend of cloud forest and lush montane grassland, this pristine plateau shelters a rich array of endemic plants and animals adapted to its cool climate. Graceful sambar deer roam the open grasslands, sharing the plateau with giant squirrels, wild boar and the elusive rusty-spotted cat.</p>
+              <p>Step into the enchanting cloud forest and you may meet rare lizards such as the rhino-horned lizard, while birdwatchers are rewarded by both migratory visitors and highland endemics. Horton Plains is a living lesson in how altitude shapes biodiversity, and an invitation to experience one of the island's most atmospheric landscapes.</p>
+            </div>
+            <aside class="chapter__aside" data-reveal>
+              <dl class="keyfacts">
+                <div><dt>Elevation</dt><dd>2,100 m</dd></div>
+                <div><dt>Climate</dt><dd>Cool &amp; misty</dd></div>
+                <div><dt>Habitat</dt><dd>Grassland &amp; cloud forest</dd></div>
+                <div><dt>Look for</dt><dd>Sambar deer</dd></div>
+              </dl>
+              <div class="map-embed" data-map-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3961.6739945881277!2d80.79975837581752!3d6.809451319772637!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae3882edb4b78ef%3A0xcebca89153777249!2sHorton%20Plains%20National%20Park!5e0!3m2!1sen!2slk!4v1703643989655!5m2!1sen!2slk" data-map-title="Map of Horton Plains National Park">
+                <div class="map-embed__facade">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+                  <button class="btn btn--sm" type="button">Load interactive map</button>
+                  <small>Loads Google Maps, which may set cookies.</small>
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="gallery mt-l" data-gallery data-reveal>
+            <button type="button" data-full="assets/img/horton-plains.jpg" data-caption="Montane grassland and a highland lake at Horton Plains"><img src="assets/img/horton-plains-sm.jpg" width="760" height="570" loading="lazy" decoding="async" alt="Montane grassland and a highland lake at Horton Plains"></button>
+            <button type="button" data-full="assets/img/horton-sambar.jpg" data-caption="Sambar deer grazing on the plains"><img src="assets/img/horton-sambar-sm.jpg" width="760" height="483" loading="lazy" decoding="async" alt="Sambar deer grazing on the plains"></button>
+            <button type="button" data-full="assets/img/horton-grassland.jpg" data-caption="Rhododendron scrub and grassland on the plateau"><img src="assets/img/horton-grassland-sm.jpg" width="760" height="481" loading="lazy" decoding="async" alt="Flowering highland scrub and grassland"></button>
+          </div>
+        </article>
 
-    <script src="./script.js"></script>
-    <script src="//unpkg.com/alpinejs" defer></script>
+        <article class="chapter" id="hikkaduwa" aria-labelledby="hikkaduwa-title">
+          <header class="chapter__head" data-reveal>
+            <span class="chapter__num" aria-hidden="true">02</span>
+            <div class="flow" style="--flow:.6rem"><p class="eyebrow">Southern coast</p><h2 id="hikkaduwa-title">Hikkaduwa <em>Marine National Park</em></h2></div>
+            <span class="tag">Marine · Coral reef</span>
+          </header>
+          <div class="chapter__body">
+            <div class="prose" data-reveal>
+              <p class="lede">Declared a nature reserve in 1988 and upgraded to national park status in 2002, Hikkaduwa is one of only two marine national parks in Sri Lanka.</p>
+              <p>Its coral reefs are among the most diverse and accessible in the region. A sheltered lagoon cradles the main fringing reef, averaging around five metres deep. It is a canvas of more than 60 coral species, from boulder and encrusting forms to delicate branching <em>Acropora</em> and cabbage-like <em>Montipora</em>.</p>
+              <p>Sea turtles graze the swaying seagrass beds while parrotfish, angelfish and butterflyfish weave through the corals. On the outer slope of the reef, divers may meet blacktip reef sharks alongside hawksbill and green turtles, a reminder of the remarkable world that lies just beneath the surface.</p>
+            </div>
+            <aside class="chapter__aside" data-reveal>
+              <dl class="keyfacts">
+                <div><dt>National park</dt><dd>Since 2002</dd></div>
+                <div><dt>Reef depth</dt><dd>≈ 5 m</dd></div>
+                <div><dt>Corals</dt><dd>60+ species</dd></div>
+                <div><dt>Look for</dt><dd>Green turtles</dd></div>
+              </dl>
+              <div class="map-embed" data-map-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1014087.2498241655!2d79.58284225586688!3d6.857207372684512!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae1770f548d710b%3A0x159baa380959fcaa!2sHikkaduwa%20Marine%20National%20Park!5e0!3m2!1sen!2slk!4v1703664967092!5m2!1sen!2slk" data-map-title="Map of Hikkaduwa Marine National Park">
+                <div class="map-embed__facade">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+                  <button class="btn btn--sm" type="button">Load interactive map</button>
+                  <small>Loads Google Maps, which may set cookies.</small>
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="gallery mt-l" data-gallery data-reveal>
+            <button type="button" data-full="assets/img/hikkaduwa-snorkel.jpg" data-caption="Snorkellers exploring Hikkaduwa's shallow reef"><img src="assets/img/hikkaduwa-snorkel-sm.jpg" width="760" height="522" loading="lazy" decoding="async" alt="Two snorkellers exploring a shallow coral reef"></button>
+            <button type="button" data-full="assets/img/hikkaduwa-lionfish.jpg" data-caption="A lionfish hovering above the coral"><img src="assets/img/hikkaduwa-lionfish-sm.jpg" width="760" height="404" loading="lazy" decoding="async" alt="A diver photographing a lionfish above coral"></button>
+            <button type="button" data-full="assets/img/hikkaduwa-reef.jpg" data-caption="An anemonefish among soft corals"><img src="assets/img/hikkaduwa-reef-sm.jpg" width="760" height="458" loading="lazy" decoding="async" alt="An anemonefish among purple soft corals"></button>
+            <button type="button" data-full="assets/img/hikkaduwa-coast.jpg" data-caption="Sunset over the palm-fringed coast"><img src="assets/img/hikkaduwa-coast-sm.jpg" width="760" height="458" loading="lazy" decoding="async" alt="Sunset over a palm-fringed beach"></button>
+          </div>
+        </article>
+
+        <article class="chapter" id="minneriya" aria-labelledby="minneriya-title">
+          <header class="chapter__head" data-reveal>
+            <span class="chapter__num" aria-hidden="true">03</span>
+            <div class="flow" style="--flow:.6rem"><p class="eyebrow">North Central Province</p><h2 id="minneriya-title">Minneriya <em>National Park</em></h2></div>
+            <span class="tag">Dry zone · Reservoir</span>
+          </header>
+          <div class="chapter__body">
+            <div class="prose" data-reveal>
+              <p class="lede">Compact but astonishingly diverse, Minneriya packs grassland, scrub, dry tropical forest and wetland into roughly 89 square kilometres.</p>
+              <p>At its heart lies the Minneriya tank, an ancient man-made reservoir that becomes a lifeline for wildlife through the arid months. Spotted deer, purple-faced langurs, toque macaques and elusive sloth bears live here, along with a small population of leopards, while the skies belong to hanging parrots, brown-capped babblers and green bee-eaters.</p>
+              <p>But the true spectacle is <strong>"The Gathering"</strong>. From roughly July to October, as water elsewhere dries up, more than 300 elephants converge on the retreating shoreline in the largest congregation of Asian elephants anywhere in the world.</p>
+            </div>
+            <aside class="chapter__aside" data-reveal>
+              <dl class="keyfacts">
+                <div><dt>Area</dt><dd>≈ 89 km²</dd></div>
+                <div><dt>Highlight</dt><dd>The Gathering</dd></div>
+                <div><dt>Season</dt><dd>July – October</dd></div>
+                <div><dt>Elephants</dt><dd>300+</dd></div>
+              </dl>
+              <div class="map-embed" data-map-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126486.73910518126!2d80.58472596806844!3d7.82042581227949!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3afcaf01e98dd4d9%3A0x32690ce1665dc6c2!2sMinneriya%20National%20Park%20Safari!5e0!3m2!1sen!2slk!4v1703681282076!5m2!1sen!2slk" data-map-title="Map of Minneriya National Park">
+                <div class="map-embed__facade">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+                  <button class="btn btn--sm" type="button">Load interactive map</button>
+                  <small>Loads Google Maps, which may set cookies.</small>
+                </div>
+              </div>
+            </aside>
+          </div>
+          <div class="gallery mt-l" data-gallery data-reveal>
+            <button type="button" data-full="assets/img/minneriya-storks.jpg" data-caption="Open-billed storks foraging on the grassland"><img src="assets/img/minneriya-storks-sm.jpg" width="760" height="507" loading="lazy" decoding="async" alt="A flock of open-billed storks foraging on grassland"></button>
+            <button type="button" data-full="assets/img/minneriya-safari.jpg" data-caption="Watching the herd from a safari jeep"><img src="assets/img/minneriya-safari-sm.jpg" width="760" height="426" loading="lazy" decoding="async" alt="Visitors in a jeep watching a herd of elephants"></button>
+            <button type="button" data-full="assets/img/minneriya-lake.jpg" data-caption="Calm waters of the ancient Minneriya tank"><img src="assets/img/minneriya-lake-sm.jpg" width="612" height="408" loading="lazy" decoding="async" alt="Calm waters of a reservoir under a blue sky"></button>
+            <button type="button" data-full="assets/img/elephants-river.jpg" data-caption="Elephants crossing the water together"><img src="assets/img/elephants-river-sm.jpg" width="612" height="408" loading="lazy" decoding="async" alt="A herd of elephants crossing shallow water"></button>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <section class="section" id="wildlife" aria-labelledby="wildlife-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div class="flow" data-reveal>
+            <p class="eyebrow">At a glance</p>
+            <h2 id="wildlife-title">Common wildlife <em>across the parks.</em></h2>
+          </div>
+          <p class="lede" data-reveal>Three animals you are likely to meet on your travels, and a few facts worth knowing before you do.</p>
+        </div>
+        <div class="table-wrap" data-reveal>
+          <table>
+            <caption>Summary of common wildlife</caption>
+            <thead><tr><th scope="col">Animal</th><th scope="col">Interesting facts</th><th scope="col">Where to look</th></tr></thead>
+            <tbody>
+              <tr>
+                <th scope="row"><div class="cell-species"><img src="assets/img/sambar-deer-sm.jpg" width="64" height="64" loading="lazy" alt=""><div><strong>Sambar deer</strong><span class="sci">Rusa unicolor</span></div></div></th>
+                <td>One of the largest deer species, native to the Indian subcontinent, Southeast Asia and parts of China. Stags carry sturdy, three-tined antlers.</td>
+                <td>Horton Plains</td>
+              </tr>
+              <tr>
+                <th scope="row"><div class="cell-species"><img src="assets/img/leatherback-turtle-sm.jpg" width="64" height="64" loading="lazy" alt=""><div><strong>Leatherback sea turtle</strong><span class="sci">Dermochelys coriacea</span></div></div></th>
+                <td>The largest living marine turtle, named for its leathery shell. A migratory species that crosses entire oceans before returning to nest.</td>
+                <td>Southern beaches</td>
+              </tr>
+              <tr>
+                <th scope="row"><div class="cell-species"><img src="assets/img/grey-langurs-sm.jpg" width="64" height="64" loading="lazy" alt=""><div><strong>Grey langurs</strong><span class="sci">Semnopithecus</span></div></div></th>
+                <td>Old World monkeys of South Asia, known for their black faces and close-knit social groups called troops.</td>
+                <td>Minneriya &amp; the dry zone</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <a class="cta-band mt-xl" href="animals_in_srilanka.html" style="text-decoration:none" data-reveal>
+          <img src="assets/img/spotted-deer-sm.jpg" width="760" height="570" loading="lazy" decoding="async" alt="">
+          <p class="eyebrow">Keep exploring</p>
+          <h2>Meet the island's <em>unique</em> animals.</h2>
+          <span class="btn">Open the field guide <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-cta">
+        <div class="flow">
+          <p class="eyebrow">Field notes</p>
+          <h2>Stories from the wild, <em>once a month.</em></h2>
+        </div>
+        <form class="newsletter" data-newsletter novalidate>
+          <label class="visually-hidden" for="nl-email">Email address</label>
+          <div class="newsletter__row">
+            <input id="nl-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+            <button class="btn" type="submit">Subscribe</button>
+          </div>
+          <small>Sightings, conservation news and park guides. No spam, unsubscribe any time.</small>
+          <p class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Wildlife in Sri Lanka home page">
+            <img src="assets/logo.svg" alt="" width="40" height="40">
+            <span class="brand__text"><span class="brand__name" style="color:var(--on-dark)">Wildlife</span><span class="brand__sub">in Sri Lanka</span></span>
+          </a>
+          <p>Raising awareness of the island's extraordinary wildlife and the people working to protect it.</p>
+          <div class="socials">
+            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2.5A4.5 4.5 0 0 0 8 7.5V10H5.5v4H8v7h4v-7h3l.5-4H12V8a1 1 0 0 1 1-1h2z"/></svg></a>
+            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+            <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h4.5L20 20h-4.5zM20 4l-6.6 7.2M4 20l6.6-7.2"/></svg></a>
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V17M8 7.5v.01M12 17v-6.5M12 13.5a2.5 2.5 0 0 1 5 0V17"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="introduction.html">Introduction</a></li>
+            <li><a href="animals_in_srilanka.html">Animals of Sri Lanka</a></li>
+            <li><a href="sl_leopard.html">Sri Lankan leopards</a></li>
+            <li><a href="department.html">About the Department</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>National parks</h3>
+          <ul>
+            <li><a href="yala.html">Yala</a></li>
+            <li><a href="wilpattu.html">Wilpattu</a></li>
+            <li><a href="introduction.html#horton">Horton Plains</a></li>
+            <li><a href="introduction.html#hikkaduwa">Hikkaduwa Marine</a></li>
+            <li><a href="introduction.html#minneriya">Minneriya</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Resources</h3>
+          <ul>
+            <li><a href="https://www.dwc.gov.lk/" target="_blank" rel="noopener noreferrer">Dept. of Wildlife Conservation ↗</a></li>
+            <li><a href="https://www.iucnredlist.org/" target="_blank" rel="noopener noreferrer">IUCN Red List ↗</a></li>
+            <li><a href="https://www.worldwildlife.org/" target="_blank" rel="noopener noreferrer">World Wildlife Fund ↗</a></li>
+            <li><a href="https://www.panthera.org/" target="_blank" rel="noopener noreferrer">Panthera ↗</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <p class="footer-wordmark" aria-hidden="true">Sri Lanka</p>
+    <div class="container footer-bottom">
+      <span>© <span data-year>2025</span> Wildlife in Sri Lanka. A student web design project.</span>
+      <a class="back-to-top" href="#top">Back to top <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+    </div>
+  </footer>
 </body>
 </html>

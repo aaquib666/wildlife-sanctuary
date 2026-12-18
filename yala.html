@@ -1,226 +1,277 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB" class="no-js">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yala National Park</title>
-
-    <!--- Social Media Icons Link -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-
-    <!-- Add Favicon -->
-    <link rel="icon" href="./Images/logoico.ico" type="icon/ico">
-    <link rel="shortcut icon" href="./Images/logoico.ico" type="icon/ico">
-
-    <link href="./yala.css" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yala National Park: Land of the leopard | Wildlife in Sri Lanka</title>
+  <meta name="description" content="Yala National Park: history, best time to visit, the animals you'll meet and a photo gallery from one of Sri Lanka's oldest and most famous national parks.">
+  <meta name="theme-color" content="#0b120e">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Yala National Park: Land of the leopard | Wildlife in Sri Lanka">
+  <meta property="og:description" content="Yala National Park: history, best time to visit, the animals you'll meet and a photo gallery from one of Sri Lanka's oldest and most famous national parks.">
+  <meta property="og:image" content="assets/img/sloth-bear.jpg">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Instrument+Sans:wght@400..600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
 </head>
-<body>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"></div>
 
-    <header id="header">
-        <!--adding the logo-->
-      
-       <!--Navigation Bar--> 
-       <section class="logo">
-           <a href="./index.html"><img class="logo" src="./Images/logopng-removebg.png" alt="w-logo" width="100px"></a>
-       </section>
-       
-       <nav>
-        <ul class="navlinks">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="introduction.html">Sri Lankan Wildlife Introduction</a></li>
-            <li><a href="department.html">Department of Wildlife Conservation</a></li>
-            <li><a href="sl_leopard.html">Sri Lankan Leopards</a></li>
-            <li><a href="animals_in_srilanka.html">Animals in Sri Lanka</a></li>
+  <header class="site-header">
+    <div class="container container--wide site-header__inner">
+      <a class="brand" href="index.html" aria-label="Wildlife in Sri Lanka home page">
+        <img src="assets/logo.svg" alt="" width="40" height="40">
+        <span class="brand__text"><span class="brand__name">Wildlife</span><span class="brand__sub">in Sri Lanka</span></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="introduction.html">Introduction</a></li>
+          <li><a href="animals_in_srilanka.html">Animals</a></li>
+          <li><a href="sl_leopard.html">Leopards</a></li>
+          <li><a href="department.html">The Department</a></li>
+          <li><a href="contact.html">Contact</a></li>
         </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn--sm btn--ghost" href="signup.html">Sign in</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu"><span></span></button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-nav" id="mobile-nav">
+    <nav aria-label="Mobile">
+      <ol>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="introduction.html">Introduction</a></li>
+        <li><a href="animals_in_srilanka.html">Animals</a></li>
+        <li><a href="sl_leopard.html">Leopards</a></li>
+        <li><a href="department.html">The Department</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="signup.html">Sign in</a></li>
+      </ol>
+      <div class="mobile-nav__foot"><span class="mono">7.8731° N · 80.7718° E</span><span>Protecting the island's wild heart</span></div>
     </nav>
-    <a class="contact" a href="signup.html" ><button>Login</button></a>
-        <section class="menubtn">
-            <input type="checkbox" role="button" aria-label="Display The Menu" class="menu">
-        </section>
-        <section class="dropdown_menu">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="introduction.html">Sri Lankan Wildlife Introduction</a></li>
-            <li><a href="department.html">Department of Wildlife Conservation</a></li>
-            <li><a href="sl_leopard.html">Sri Lankan Leopards</a></li>
-            <li><a href="animals_in_srilanka.html">Animals in Sri Lanka</a></li>
-            <li><a href="signup.html">Login</a></li>
-        </section>
-           <script>
-               const menu_btn = document.querySelector('.menubtn')
-               const menubtnICON = document.querySelector('.menu_btn input')
-               const dropmenu = document.querySelector('.dropdown_menu')
-    
-               menu_btn.onclick = function(){
-                   dropmenu.classList.toggle('open')
-                   const isOpen = dropmenu.classList.contains('open')
-               }
-           </script>
-      </header>
-
-<main>     
-    
-<!-- Hero Banner -->
-<section class="banner-yala">
-    <section class="banner-content">
-        <h1>Yala National Park</h1>
-    </section>
-</section>
-
-<div x-data="{
-    yalaData: {},
-    editingYala: false,
-    fetchYalaData: async function() {
-        const response = await fetch('./yala.json');
-        const data = await response.json();
-        this.yalaData = data.yala;
-        // Retrieve data from local storage if available
-        const storedYalaData = localStorage.getItem('yalaData');
-        if (storedYalaData) {
-            this.yalaData = JSON.parse(storedYalaData);
-        }
-    },
-    editYala: function() {
-        this.editingYala = true;
-    },
-    saveYala: function() {
-        localStorage.setItem('yalaData', JSON.stringify(this.yalaData));
-        this.editingYala = false;
-    }
-}" x-init="fetchYalaData">
-    <section class="history">
-        <h1 id="yala-title" x-text="yalaData.title" x-show="!editingYala"></h1>
-        <textarea id="yala-title" x-model="yalaData.title" x-show="editingYala"></textarea>
-         
-        <p id="yala-history-p" x-text="yalaData.description" x-show="!editingYala"></p>
-        <textarea id="yala-history-p" x-model="yalaData.description" x-show="editingYala"></textarea>
-
-        <ul x-show="!editingYala">
-            <template x-for="(item, index) in yalaData.info" :key="index">
-                <li x-html="item"></li>
-                <br>
-            </template>
-        </ul>
-        <textarea x-model="yalaData.info" x-show="editingYala"></textarea>
-
-        <button @click="editYala" x-show="!editingYala">Edit</button>
-        <button @click="saveYala" x-show="editingYala">Save</button>
-    </section>
-</div>
-
-<h2 id="yala-img-title">Images from the Wonders of Yala National Park</h2>
-    <h3 id="yala-img-subtitle">Some animals that are often seen in Yala National Park include:</h3>
-<section class="yala-subimgs">
-    <img src="./Images/yala-01.jpg" alt="Yala SubImg 1">
-    <img src="./Images/yala-02.jpg" alt="Yala SubImg 2">
-    <img src="./Images/yala-03.jpeg" alt="Yala SubImg 3">
-</section>
-
-<div x-data="{
-    yalanimals: [],
-    editingAnimals: false,
-    fetchAnimals: async function() {
-        const response = await fetch('./yala.json');
-        const data = await response.json();
-        this.yalanimals = data.animals;
-        // Retrieve data from local storage if available
-        const storedAnimals = localStorage.getItem('yalanimals');
-        if (storedAnimals) {
-            this.yalanimals = JSON.parse(storedAnimals);
-        }
-    },
-    editAnimals: function() {
-        this.editingAnimals = true;
-    },
-    saveAnimals: function() {
-        localStorage.setItem('yalanimals', JSON.stringify(this.yalanimals));
-        this.editingAnimals = false;
-    }
-}" x-init="fetchAnimals">
-    <section class="main-animalbox">
-        <template x-for="animal in yalanimals" :key="animal.id">
-            <section class="animal-box">
-                <h2 x-text="animal.name" x-show="!editingAnimals"></h2>
-                <textarea x-model="animal.name" x-show="editingAnimals"></textarea>
-                <i x-text="animal.scientificName" x-show="!editingAnimals"></i>
-                <textarea x-model="animal.scientificName" x-show="editingAnimals"></textarea>
-                <p x-text="animal.description" x-show="!editingAnimals"></p>
-                <textarea x-model="animal.description" x-show="editingAnimals"></textarea>
-            </section>
-        </template>
-        <button @click="editAnimals" x-show="!editingAnimals">Edit</button>
-        <button @click="saveAnimals" x-show="editingAnimals">Save</button>
-    </section>
-</div>
-
-<!--- Visit Wilpattu --->
-
-<section class="parks-btn">
-    <a href="./wilpattu.html" class="parks-glow-btn">Visit Wilpattu (CSS2)</a>
-</section>
-    
-</main>
-
-<!-- Footer -->  
-
-<footer>
-    <section class="footer">
-        <section class="row-socials">
-            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">
-                <i class="fab fa-facebook-square"></i></a>
-
-            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">
-                <i class="fa-brands fa-instagram"></i></a>
-
-            <a href="https://www.x.com" target="_blank" rel="noopener noreferrer">
-                <i class="fa-brands fa-square-x-twitter"></i></a>
-
-            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">
-                <i class="fa-brands fa-linkedin"></i></a>
-        </section>
-        
-        <section class="row-links">
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="services">Our Services</a></li>
-                <li><a href="department.html">About Us</a></li>
-                <li><a href="tos">Terms & Conditions</a></li>
-                <li><a href="#">Contact Us</a></li>
-            </ul>
-        </section>
-
-<!--- Newsletter --->
-      
-<div class="container">
-
-    <h2 id="newltr-hd">Subscribe to Our Newsletter</h2>
-
-      <form x-data="newsletterForm()" x-on:submit.prevent="subscribe">
-        <input type="text" placeholder="Enter Email address" x-model="email" required>
-        <input type="submit" value="Subscribe">
-      </form>
-
   </div>
-        
-        <section class="row">
-            &copy; 2023 Wildlife in Sri Lanka. All rights reserved. 
-        </section>
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="page-hero__media">
+        <img src="assets/img/sloth-bear.jpg" srcset="assets/img/sloth-bear-sm.jpg 760w, assets/img/sloth-bear.jpg 1800w" sizes="100vw" width="1800" height="1200" alt="A sloth bear standing on a granite boulder among trees" fetchpriority="high" decoding="async">
+      </div>
+      <div class="container">
+        <div class="page-hero__content">
+          <ol class="breadcrumb fade-up" style="--d:.1s" aria-label="Breadcrumb"><li><a href="index.html">Home</a></li><li><a href="animals_in_srilanka.html#parks">National parks</a></li><li aria-current="page">Yala</li></ol>
+          <p class="eyebrow fade-up" style="--d:.2s">South-east Sri Lanka · Est. 1938</p>
+          <h1 id="page-title" class="reveal-lines"><span class="line"><span style="--i:0">Yala</span></span><span class="line"><span style="--i:1"><em>National Park</em></span></span></h1>
+          <p class="fade-up" style="--d:.7s">Where history, biodiversity and natural beauty converge, and where the leopard rules the rocks.</p>
+        </div>
+      </div>
+      <span class="page-hero__caption">Sri Lankan sloth bear · Yala</span>
     </section>
 
-<!-- Yala National Park, Sri Lanka -->
-<!-- https://yalasrilanka.lk/ -->
+    <section class="section section--tight" aria-label="Key facts">
+      <div class="container">
+        <dl class="facts" data-reveal>
+          <div><dt>Sanctuary since</dt><dd>1900</dd></div>
+          <div><dt>National park</dt><dd>1938</dd></div>
+          <div><dt>Area</dt><dd>≈130,000 <small>ha</small></dd></div>
+          <div><dt>Mammals</dt><dd>44 <small>species</small></dd></div>
+          <div><dt>Birds</dt><dd>215 <small>species</small></dd></div>
+        </dl>
+      </div>
+    </section>
 
-<!-- Sri Lanka Tourism -->
-<!-- https://www.tourism.lk/ -->
+    <section class="section" style="padding-top:0" aria-labelledby="history-title">
+      <div class="container">
+        <div class="split split--wide-left split--top">
+          <div class="flow" data-reveal>
+            <p class="eyebrow">History</p>
+            <h2 id="history-title">Unveiling the past: <em>Yala's rich history.</em></h2>
+            <p class="lede dropcap">One of Sri Lanka's oldest national parks, Yala became a wildlife sanctuary in 1900 and a national park in 1938, one of the country's first two, alongside Wilpattu.</p>
+            <p>At its heart stands Sithulpawa, an ancient Buddhist monastery believed to date back some 2,000 years. Today the park plays a crucial role in conserving Sri Lankan elephants, leopards and aquatic birds, and its concentration of leopards ranks among the highest anywhere in the world.</p>
+            <p>Yala lies in a dry, semi-arid region with annual rainfall of roughly 500–775 mm and temperatures from about 26.4 °C in January to 30 °C in April. Natural rock pools provide water all year round, while to the south-east the park meets the sea in beaches and rolling sand dunes.</p>
+          </div>
+          <div data-reveal>
+            <ol class="timeline">
+              <li><time>~2,000 yrs</time><p>Sithulpawa monastery founded in what is now the heart of the park.</p></li>
+              <li><time>British era</time><p>The land is used as a hunting ground for the colonial elite.</p></li>
+              <li><time>1900</time><p>Declared a wildlife sanctuary, the first step towards protection.</p></li>
+              <li><time>1938</time><p>Becomes one of Sri Lanka's first two national parks.</p></li>
+              <li><time>Today</time><p>A global stronghold for leopards, elephants and wetland birds.</p></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<!-- BirdLife International -->
-<!-- https://www.birdlife.org/ -->
+    <section class="section section--paper2" aria-labelledby="plan-title">
+      <div class="container">
+        <div class="split split--top">
+          <div class="flow" data-reveal>
+            <p class="eyebrow">Plan your visit</p>
+            <h2 id="plan-title">Know before <em>you go.</em></h2>
+            <ul class="info-list">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><strong>Location</strong><p>Sri Lanka's south-east, along the Indian Ocean, covering nearly 130,000 hectares.</p></div></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5M12 7v5l3 2"/></svg><div><strong>Historical transformation</strong><p>Once a hunting ground for the elite under British rule, Yala's journey to protected area reflects a profound shift in attitudes towards wildlife.</p></div></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><div><strong>Best time to visit</strong><p>February to July. Lower water levels draw animals into the open, improving your chances of sightings.</p></div></li>
+            </ul>
+          </div>
+          <div class="contact-card" data-reveal>
+            <h3>Visiting calendar</h3>
+            <p style="color:var(--text-muted);margin-top:.5rem">When wildlife is easiest to spot.</p>
+            <div class="season" role="img" aria-label="Best months to visit: February to July">
+              <span>J</span><span class="is-best">F</span><span class="is-best">M</span><span class="is-best">A</span><span class="is-best">M</span><span class="is-best">J</span><span class="is-best">J</span><span class="is-ok">A</span><span>S</span><span>O</span><span>N</span><span class="is-ok">D</span>
+            </div>
+            <div class="season-legend"><span><i></i>Best</span><span><i class="ok"></i>Good</span><span><i class="off"></i>Variable</span></div>
+            <hr style="border:0;border-top:1px solid var(--line-light);margin:1.5rem 0">
+            <p style="font-size:.92rem;color:var(--text-muted)">Tip: early-morning and late-afternoon game drives offer the best light and the most active animals.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<!-- The National Parks Trust of Sri Lanka -->
-<!-- http://www.nptrust.org/ -->
-    
-</footer>
+    <section class="section section--dark" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div class="flow" data-reveal>
+            <p class="eyebrow">Gallery</p>
+            <h2 id="gallery-title">Wonders <em>of Yala.</em></h2>
+          </div>
+          <p class="lede" data-reveal>Tap any photo to open it full screen. Use the arrow keys or swipe to browse.</p>
+        </div>
+        <div class="gallery" data-gallery data-reveal>
+          <button type="button" data-full="assets/img/leopard-rock.jpg" data-caption="A leopard resting on Yala's granite"><img src="assets/img/leopard-rock-sm.jpg" width="760" height="507" loading="lazy" decoding="async" alt="A leopard resting on granite rock"></button>
+          <button type="button" data-full="assets/img/yala-peacock.jpg" data-caption="A peacock in the treetops"><img src="assets/img/yala-peacock-sm.jpg" width="760" height="570" loading="lazy" decoding="async" alt="A peacock perched among green treetops"></button>
+          <button type="button" data-full="assets/img/yala-crocodile.jpg" data-caption="A crocodile cruising a lagoon"><img src="assets/img/yala-crocodile-sm.jpg" width="700" height="475" loading="lazy" decoding="async" alt="A crocodile swimming at the surface of a lagoon"></button>
+          <button type="button" data-full="assets/img/yala-plains.jpg" data-caption="Deer and a displaying peacock on the open plains"><img src="assets/img/yala-plains-sm.jpg" width="760" height="428" loading="lazy" decoding="async" alt="Spotted deer and a peacock on open grassland"></button>
+          <button type="button" data-full="assets/img/yala-gate.jpg" data-caption="The entrance gate to Yala National Park"><img src="assets/img/yala-gate-sm.jpg" width="760" height="570" loading="lazy" decoding="async" alt="The stone entrance gate of Yala National Park"></button>
+        </div>
+      </div>
+    </section>
 
-    <script src="./script.js"></script>
-    <script src="//unpkg.com/alpinejs" defer></script>
+    <section class="section section--darker" aria-labelledby="animals-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div class="flow" data-reveal>
+            <p class="eyebrow">Residents</p>
+            <h2 id="animals-title">Animals often <em>seen in Yala.</em></h2>
+          </div>
+          <p class="lede" data-reveal>Beyond the leopards, keep your eyes open for these three: one in the trees, one in the water and one on the rocks.</p>
+        </div>
+        <div class="animal-cards" data-stagger>
+          <article class="animal-card" data-reveal>
+            <div class="card__media"><img src="assets/img/yala-peacock-sm.jpg" width="760" height="570" loading="lazy" decoding="async" alt="A peacock perched in a tree"></div>
+            <div class="animal-card__body">
+              <h3>Peacock</h3><p class="sci">Pavo cristatus</p>
+              <ul><li>10–25 years</li><li>Forest &amp; grassland</li><li>Insects, plants</li></ul>
+              <p>A beautiful bird famed for its vibrant, iridescent plumage, feeding on insects, plants and small animals across forest and grassland.</p>
+            </div>
+          </article>
+          <article class="animal-card" data-reveal>
+            <div class="card__media"><img src="assets/img/yala-crocodile-sm.jpg" width="700" height="475" loading="lazy" decoding="async" alt="A crocodile in a lagoon"></div>
+            <div class="animal-card__body">
+              <h3>Saltwater crocodile</h3><p class="sci">Crocodylus porosus</p>
+              <ul><li>70–100 years</li><li>Coast &amp; mangroves</li><li>Fish, mammals, birds</li></ul>
+              <p>The largest living reptile, known for its powerful jaws and commanding presence in Yala's coastal lagoons and mangrove swamps.</p>
+            </div>
+          </article>
+          <article class="animal-card" data-reveal>
+            <div class="card__media"><img src="assets/img/sloth-bear-sm.jpg" width="760" height="507" loading="lazy" decoding="async" alt="A sloth bear on a rock"></div>
+            <div class="animal-card__body">
+              <h3>Sri Lankan sloth bear</h3><p class="sci">Melursus ursinus inornatus</p>
+              <ul><li>20–25 years</li><li>Forest &amp; grassland</li><li>Termites, fruit</li></ul>
+              <p>A shaggy-coated bear with a white V-shaped mark on its chest, feeding on insects, fruit and termites. It is one of Yala's most memorable sightings.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <a class="next-park" href="wilpattu.html">
+      <img src="assets/img/wilpattu-track.jpg" srcset="assets/img/wilpattu-track-sm.jpg 760w, assets/img/wilpattu-track.jpg 1200w" sizes="100vw" width="1200" height="822" loading="lazy" decoding="async" alt="">
+      <span class="container" style="display:block">
+        <span class="eyebrow">Next park</span>
+        <span style="display:block;font-family:var(--font-display);font-weight:300;font-size:var(--step-5);line-height:1;margin-top:1rem">Wilpattu <em style="color:var(--amber)">National Park</em></span>
+        <span class="btn">Continue the journey <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </span>
+    </a>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-cta">
+        <div class="flow">
+          <p class="eyebrow">Field notes</p>
+          <h2>Stories from the wild, <em>once a month.</em></h2>
+        </div>
+        <form class="newsletter" data-newsletter novalidate>
+          <label class="visually-hidden" for="nl-email">Email address</label>
+          <div class="newsletter__row">
+            <input id="nl-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+            <button class="btn" type="submit">Subscribe</button>
+          </div>
+          <small>Sightings, conservation news and park guides. No spam, unsubscribe any time.</small>
+          <p class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Wildlife in Sri Lanka home page">
+            <img src="assets/logo.svg" alt="" width="40" height="40">
+            <span class="brand__text"><span class="brand__name" style="color:var(--on-dark)">Wildlife</span><span class="brand__sub">in Sri Lanka</span></span>
+          </a>
+          <p>Raising awareness of the island's extraordinary wildlife and the people working to protect it.</p>
+          <div class="socials">
+            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2.5A4.5 4.5 0 0 0 8 7.5V10H5.5v4H8v7h4v-7h3l.5-4H12V8a1 1 0 0 1 1-1h2z"/></svg></a>
+            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+            <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h4.5L20 20h-4.5zM20 4l-6.6 7.2M4 20l6.6-7.2"/></svg></a>
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V17M8 7.5v.01M12 17v-6.5M12 13.5a2.5 2.5 0 0 1 5 0V17"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="introduction.html">Introduction</a></li>
+            <li><a href="animals_in_srilanka.html">Animals of Sri Lanka</a></li>
+            <li><a href="sl_leopard.html">Sri Lankan leopards</a></li>
+            <li><a href="department.html">About the Department</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>National parks</h3>
+          <ul>
+            <li><a href="yala.html">Yala</a></li>
+            <li><a href="wilpattu.html">Wilpattu</a></li>
+            <li><a href="introduction.html#horton">Horton Plains</a></li>
+            <li><a href="introduction.html#hikkaduwa">Hikkaduwa Marine</a></li>
+            <li><a href="introduction.html#minneriya">Minneriya</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Resources</h3>
+          <ul>
+            <li><a href="https://www.dwc.gov.lk/" target="_blank" rel="noopener noreferrer">Dept. of Wildlife Conservation ↗</a></li>
+            <li><a href="https://www.iucnredlist.org/" target="_blank" rel="noopener noreferrer">IUCN Red List ↗</a></li>
+            <li><a href="https://www.worldwildlife.org/" target="_blank" rel="noopener noreferrer">World Wildlife Fund ↗</a></li>
+            <li><a href="https://www.panthera.org/" target="_blank" rel="noopener noreferrer">Panthera ↗</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <p class="footer-wordmark" aria-hidden="true">Sri Lanka</p>
+    <div class="container footer-bottom">
+      <span>© <span data-year>2025</span> Wildlife in Sri Lanka. A student web design project.</span>
+      <a class="back-to-top" href="#top">Back to top <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+    </div>
+  </footer>
 </body>
 </html>

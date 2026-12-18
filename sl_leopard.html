@@ -1,265 +1,327 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB" class="no-js">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sri Lankan Leopard</title>
-
-    <!--- Social Media Icons Link -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-
-    <!-- Add Favicon -->
-    <link rel="icon" href="./Images/logoico.ico" type="icon/ico">
-    <link rel="shortcut icon" href="./Images/logoico.ico" type="icon/ico">
-
-    <link href="./styles.css" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sri Lankan Leopards: Stealth and splendour | Wildlife in Sri Lanka</title>
+  <meta name="description" content="The Sri Lankan leopard (Panthera pardus kotiya): where to see it in Yala, Wilpattu and Kumana, the threats it faces, and what is being done to protect it.">
+  <meta name="theme-color" content="#0b120e">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sri Lankan Leopards: Stealth and splendour | Wildlife in Sri Lanka">
+  <meta property="og:description" content="The Sri Lankan leopard (Panthera pardus kotiya): where to see it in Yala, Wilpattu and Kumana, the threats it faces, and what is being done to protect it.">
+  <meta property="og:image" content="assets/img/leopard-face.jpg">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Instrument+Sans:wght@400..600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
 </head>
-<body>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"></div>
 
-    <header id="header">
-        <!--adding the logo-->
-      
-       <!--Navigation Bar--> 
-       <section class="logo">
-           <a href="./index.html"><img class="logo" src="./Images/logopng-removebg.png" alt="w-logo" width="100px"></a>
-       </section>
-       
-       <nav>
-        <ul class="navlinks">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="introduction.html">Sri Lankan Wildlife Introduction</a></li>
-            <li><a href="department.html">Department of Wildlife Conservation</a></li>
-            <li><a href="sl_leopard.html">Sri Lankan Leopards</a></li>
-            <li><a href="animals_in_srilanka.html">Animals in Sri Lanka</a></li>
+  <header class="site-header">
+    <div class="container container--wide site-header__inner">
+      <a class="brand" href="index.html" aria-label="Wildlife in Sri Lanka home page">
+        <img src="assets/logo.svg" alt="" width="40" height="40">
+        <span class="brand__text"><span class="brand__name">Wildlife</span><span class="brand__sub">in Sri Lanka</span></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="introduction.html">Introduction</a></li>
+          <li><a href="animals_in_srilanka.html">Animals</a></li>
+          <li><a href="sl_leopard.html">Leopards</a></li>
+          <li><a href="department.html">The Department</a></li>
+          <li><a href="contact.html">Contact</a></li>
         </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn--sm btn--ghost" href="signup.html">Sign in</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu"><span></span></button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-nav" id="mobile-nav">
+    <nav aria-label="Mobile">
+      <ol>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="introduction.html">Introduction</a></li>
+        <li><a href="animals_in_srilanka.html">Animals</a></li>
+        <li><a href="sl_leopard.html">Leopards</a></li>
+        <li><a href="department.html">The Department</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="signup.html">Sign in</a></li>
+      </ol>
+      <div class="mobile-nav__foot"><span class="mono">7.8731° N · 80.7718° E</span><span>Protecting the island's wild heart</span></div>
     </nav>
-    <a class="contact" a href="signup.html" ><button>Login</button></a>
-        <section class="menubtn">
-            <input type="checkbox" role="button" aria-label="Display The Menu" class="menu">
-        </section>
-        <section class="dropdown_menu">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="introduction.html">Sri Lankan Wildlife Introduction</a></li>
-            <li><a href="department.html">Department of Wildlife Conservation</a></li>
-            <li><a href="sl_leopard.html">Sri Lankan Leopards</a></li>
-            <li><a href="animals_in_srilanka.html">Animals in Sri Lanka</a></li>
-            <li><a href="signup.html">Login</a></li>
-        </section>
-           <script>
-               const menu_btn = document.querySelector('.menubtn')
-               const menubtnICON = document.querySelector('.menu_btn input')
-               const dropmenu = document.querySelector('.dropdown_menu')
-    
-               menu_btn.onclick = function(){
-                   dropmenu.classList.toggle('open')
-                   const isOpen = dropmenu.classList.contains('open')
-               }
-           </script>
-      </header>
-
-<main>
-
-    <!-- Hero Banner -->
-<section class="banner-leopard">
-    <section class="banner-leopard">
-        <h1>Sri Lankan Leopard: Stealth and Splendor</h1>
-    </section>
-</section>
-    
-<!--- 3 Venues where leopards are found in Sri Lanka --->
-
-<div x-data="{
-    lpdparks: [],
-    editingParks: false,
-    fetchParks: async function() {
-        const response = await fetch('./leopard.json');
-        const data = await response.json();
-        this.lpdparks = data.leoparks;
-        // Retrieve data from local storage if available
-        const storedParks = localStorage.getItem('lpdparks');
-        if (storedParks) {
-            this.lpdparks = JSON.parse(storedParks);
-        }
-    },
-    editParks: function() {
-        this.editingParks = true;
-    },
-    saveParks: function() {
-        localStorage.setItem('lpdparks', JSON.stringify(this.lpdparks));
-        this.editingParks = false;
-    }
-}" x-init="fetchParks">
-    <section class="venues-notes">
-        <h1>Wildlife Parks in Sri Lanka</h1>
-        
-        <template x-for="park in lpdparks" :key="park.id">
-            <section>
-                <h1 x-text="park.name" x-show="!editingParks"></h1>
-                <textarea x-model="park.name" x-show="editingParks"></textarea>
-                <section>
-                    <p x-text="park.description" x-show="!editingParks"></p>
-                    <textarea x-model="park.description" x-show="editingParks"></textarea>
-                </section>
-            </section>
-        </template>
-        <button @click="editParks" x-show="!editingParks">Edit</button>
-        <button @click="saveParks" x-show="editingParks">Save</button>
-    </section>
-</div>
-
-<!--- Section 2 --->
-
-    <h1 id="section-2-title">Leopard Conservation Challenges in Sri Lanka</h1>
-<section class="section-2-leopards">
-    <h1>Threat 1: Illegal Killing for Body Parts</h1>
-
-    <img src="./Images/leopard-page1.jpg" alt="Illegal Killing for Body Parts">
-
-    <p>
-        The recent killing of a fully grown male Sri Lankan leopard at Uda Walawe National Park has raised concerns about the illegal hunting of leopards for their claws and teeth, threatening the already dwindling population. The consequences of this threat include a decline in the leopard population, which is estimated to be around 1,000 in Sri Lanka. The illegal trade in leopard body parts not only disrupts the ecosystem but also undermines conservation efforts.
-    </p>
-
-    <h2>Mechanisms to Reduce the Threat:</h2>
-
-    <ul>
-        <li>
-            <strong>Legal Protection:</strong>
-            <ul>
-                <li>The Sri Lankan leopard has been legally protected since 1964, with the last amendment in 2009 categorizing it as a "strictly protected species."</li>
-                <li>The law prohibits any harm, injury, or killing of leopards, along with the sale or trade of their body parts.</li>
-                <li>Offenses related to leopard protection are considered cognizable and non-bailable.</li>
-            </ul>
-        </li>
-        <li>
-            <strong>Enforcement Challenges:</strong>
-            <ul>
-                <li>Despite robust legal provisions, the Department of Wildlife Conservation (DWC) faces challenges in enforcement due to understaffing.</li>
-                <li>The DWC lacks the capacity to proactively protect species, and the police, who are also empowered, face issues related to expertise and training.</li>
-            </ul>
-        </li>
-        <li>
-            <strong>Capacity Building:</strong>
-            <ul>
-                <li>There is a need to address the capacity issues within the DWC, including more staffing and specialized training.</li>
-                <li>Training programs should cover areas such as genetic testing, animal forensic studies, and producing expert evidence during prosecution.</li>
-            </ul>
-        </li>
-        <li>
-            <strong>Expert Witnesses:</strong>
-            <ul>
-                <li>The 2009 amendment allows experienced DWC officers to become "expert witnesses" in prosecutions, emphasizing the need for additional training to maximize this provision.</li>
-            </ul>
-        </li>
-    </ul>
-
-    <h1>Threat 2: Lack of Comprehensive Conservation Plan</h1>
-
-    <img src="./Images/leopard-page2.jpg" alt="Lack of Comprehensive Conservation Plan">
-
-    <p>
-        The conservation and protection of leopards in Sri Lanka face challenges beyond illegal killing, including a lack of comprehensive planning and proactive measures. Despite the significance of leopards in the tourism sector, authorities have yet to develop a cohesive plan of action to safeguard the species for future generations.
-    </p>
-
-    <h2>Mechanisms to Reduce the Threat:</h2>
-
-    <ul>
-        <li>
-            <strong>Tourism Dimension:</strong>
-            <ul>
-                <li>A comprehensive plan should involve collaboration between wildlife authorities and tourism sectors to protect leopards and sustain wildlife tourism.</li>
-                <li>Considering the distribution of leopards across different zones, conservation actions should address populations both within and outside protected areas.</li>
-            </ul>
-        </li>
-        <li>
-            <strong>Population Conservation:</strong>
-            <ul>
-                <li>With fewer than 1,000 leopards remaining, urgent management actions are required to address intentional and accidental killings, as well as threats to the population's viability.</li>
-                <li>The plan should cover conservation and management actions for leopards in various ecological zones, including low-country wet and dry zones, and the hill country.</li>
-            </ul>
-        </li>
-        <li>
-            <strong>Endangered Status:</strong>
-            <ul>
-                <li>Recognizing the Sri Lankan leopard as an endemic subspecies on the brink of extinction, urgent conservation measures are crucial to prevent further decline.</li>
-                <li>The inclusion of the leopard in the National Red Data List highlights its threatened status within Sri Lanka, necessitating immediate intervention.</li>
-            </ul>
-        </li>
-    </ul>
-    </section>
-
-    <!--- Link  --->
-
-    <div x-data="{ link: 'https://www.leopocon.org/' }">
-        <section id="link-leopardorg">
-            <a :href="link">
-                <h1>Dive Deeper: Visit the following website to delve into additional information on leopard conservation in Sri Lanka and learn about ways you can make a difference.<br>Click Here<br></h1>
-            </a>
-        </section>
-    </div>    
-
-</main>
-
-<!-- Footer -->  
-
-<footer>
-    <section class="footer">
-        <section class="row-socials">
-            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">
-                <i class="fab fa-facebook-square"></i></a>
-
-            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">
-                <i class="fa-brands fa-instagram"></i></a>
-
-            <a href="https://www.x.com" target="_blank" rel="noopener noreferrer">
-                <i class="fa-brands fa-square-x-twitter"></i></a>
-
-            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">
-                <i class="fa-brands fa-linkedin"></i></a>
-        </section>
-        
-        <section class="row-links">
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="services">Our Services</a></li>
-                <li><a href="department.html">About Us</a></li>
-                <li><a href="tos">Terms & Conditions</a></li>
-                <li><a href="#">Contact Us</a></li>
-            </ul>
-        </section>
-
-<!--- Newsletter --->
-      
-<div class="container">
-
-    <h2 id="newltr-hd">Subscribe to Our Newsletter</h2>
-
-      <form x-data="newsletterForm()" x-on:submit.prevent="subscribe">
-        <input type="text" placeholder="Enter Email address" x-model="email" required>
-        <input type="submit" value="Subscribe">
-      </form>
-
   </div>
-        
-        <section class="row">
-            &copy; 2023 Wildlife in Sri Lanka. All rights reserved. 
-        </section>
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="page-hero__media">
+        <img src="assets/img/leopard-face.jpg" srcset="assets/img/leopard-face-sm.jpg 760w, assets/img/leopard-face.jpg 1525w" sizes="100vw" width="1525" height="950" alt="Close-up profile of a leopard's face and whiskers" fetchpriority="high" decoding="async" style="object-position:70% 40%">
+      </div>
+      <div class="container">
+        <div class="page-hero__content">
+          <ol class="breadcrumb fade-up" style="--d:.1s" aria-label="Breadcrumb"><li><a href="index.html">Home</a></li><li aria-current="page">Sri Lankan leopards</li></ol>
+          <p class="eyebrow fade-up" style="--d:.2s">Panthera pardus kotiya</p>
+          <h1 id="page-title" class="reveal-lines"><span class="line"><span style="--i:0">Stealth &amp;</span></span><span class="line"><span style="--i:1"><em>splendour.</em></span></span></h1>
+          <p class="fade-up" style="--d:.7s">The island's apex predator is a subspecies found nowhere else on Earth, and its future depends on what happens in the next few decades.</p>
+        </div>
+      </div>
+      <span class="page-hero__caption">Sri Lankan leopard · Endemic subspecies</span>
     </section>
 
-<!-- Wildlife Conservation Society (WCS) -->
-<!-- https://www.wcs.org/ -->
+    <section class="section" aria-labelledby="intro-title">
+      <div class="container">
+        <div class="split split--wide-left">
+          <div class="flow" data-reveal>
+            <p class="eyebrow">Meet the cat</p>
+            <h2 id="intro-title">The island's <em>top predator.</em></h2>
+            <p class="lede dropcap">With no tigers or lions to compete with, the Sri Lankan leopard sits alone at the top of the food chain. That freedom has shaped it: leopards here are often more active by day and more relaxed in the open than leopards elsewhere.</p>
+            <p>Golden coats patterned with dense rosettes make them masters of camouflage in forest, scrub and rocky outcrop alike. Yet with an estimated population of fewer than 1,000 animals, every individual matters, which is why researchers in parks like Yala know many of them by name.</p>
+          </div>
+          <figure class="media media--tall" data-clip>
+            <img src="assets/img/leopard-portrait.jpg" width="736" height="1181" loading="lazy" decoding="async" alt="A leopard looking up through green leaves">
+          </figure>
+        </div>
+        <div class="stats mt-xl" data-stagger>
+          <div class="stat" data-reveal><p class="stat__num">&lt;<span data-count="1000"><span data-count-value>0</span></span></p><p class="stat__label">leopards estimated to remain in Sri Lanka</p></div>
+          <div class="stat" data-reveal><p class="stat__num" data-count="1964" data-plain><span data-count-value>0</span></p><p class="stat__label">the year leopards gained legal protection</p></div>
+          <div class="stat" data-reveal><p class="stat__num" data-count="130"><span data-count-value>0</span><sup>+</sup></p><p class="stat__label">individuals identified in Yala alone</p></div>
+          <div class="stat" data-reveal><p class="stat__num" data-count="142"><span data-count-value>0</span><sup>km²</sup></p><p class="stat__label">area of Yala's most-studied block</p></div>
+        </div>
+      </div>
+    </section>
 
-<!-- Panthera -->
-<!-- https://www.panthera.org/ -->
+    <section class="section section--dark" id="parks" aria-labelledby="parks-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div class="flow" data-reveal>
+            <p class="eyebrow">Where to see them</p>
+            <h2 id="parks-title">Three parks, <em>three personalities.</em></h2>
+          </div>
+          <p class="lede" data-reveal>Each of Sri Lanka's great leopard parks offers a different kind of encounter, from Yala's famous residents to Kumana's quiet, remote wilderness.</p>
+        </div>
 
-<!-- Leopard Task Force, Sri Lanka -->
-<!-- http://www.leopardtaskforce.lk/ -->
+        <div data-tabs data-reveal>
+          <div class="tabs__list" role="tablist" aria-label="Leopard parks">
+            <button class="chip" role="tab" id="tab-yala" aria-controls="panel-yala" aria-selected="true">Yala</button>
+            <button class="chip" role="tab" id="tab-wilpattu" aria-controls="panel-wilpattu" aria-selected="false" tabindex="-1">Wilpattu</button>
+            <button class="chip" role="tab" id="tab-kumana" aria-controls="panel-kumana" aria-selected="false" tabindex="-1">Kumana</button>
+          </div>
 
-<!-- Smithsonian's National Zoo and Conservation Biology Institute -->
-<!-- https://nationalzoo.si.edu/ -->
+          <div class="tabs__panel park-tab" role="tabpanel" id="panel-yala" aria-labelledby="tab-yala" tabindex="0">
+            <figure class="media"><img src="assets/img/leopard-rock.jpg" srcset="assets/img/leopard-rock-sm.jpg 760w, assets/img/leopard-rock.jpg 1000w" sizes="(min-width: 960px) 600px, 100vw" width="1000" height="667" loading="lazy" decoding="async" alt="A leopard resting on a granite rock in Yala"></figure>
+            <div class="flow">
+              <h3 style="font-size:var(--step-3)">Yala National Park</h3>
+              <p>The crown jewel of Sri Lanka's safari parks, recognised worldwide for its exceptionally high density of leopards. Sightings of cats strolling across open plains or draped over rocky outcrops are Yala's signature experience.</p>
+              <p>Over 130 individuals have been identified within the park's most-studied 142 km², and new ones are still being recorded. Visitors can compare their own sightings at the park's Leopard Centre and try to identify the cats they met.</p>
+              <p class="mono" style="color:var(--on-dark-muted)">Famous residents</p>
+              <ul class="names"><li>Chaitya Male</li><li>Hamu</li><li>Lucas</li><li>Julius</li><li>Harak Hora</li><li>Aster</li></ul>
+              <div class="park-tab__stats"><div><strong>Highest</strong><span>leopard density</span></div><div><strong>Open</strong><span>rocky, scrub terrain</span></div></div>
+              <a class="btn" href="yala.html">Explore Yala <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </div>
 
-</footer>
+          <div class="tabs__panel park-tab" role="tabpanel" id="panel-wilpattu" aria-labelledby="tab-wilpattu" tabindex="0" hidden>
+            <figure class="media"><img src="assets/img/wilpattu-leopards.jpg" width="720" height="480" loading="lazy" decoding="async" alt="Two leopards on a fallen tree watched from a safari jeep in Wilpattu"></figure>
+            <div class="flow">
+              <h3 style="font-size:var(--step-3)">Wilpattu National Park</h3>
+              <p>Sri Lanka's largest park, in the north-west, is a world of dense, dark forest broken by natural sand-rimmed lakes called <em>villus</em>. Sightings are harder won than in Yala, but all the more rewarding when a leopard steps onto a track or the open shore of a lake.</p>
+              <p>Closed during the civil war, Wilpattu reopened to visitors in 2010. Its increasingly relaxed leopards now draw wildlife lovers looking for a quieter experience.</p>
+              <p class="mono" style="color:var(--on-dark-muted)">Famous residents</p>
+              <ul class="names"><li>"Prince" (Natta)</li><li>Nelum Wila Male</li><li>Cleopatra</li></ul>
+              <div class="park-tab__stats"><div><strong>Largest</strong><span>national park</span></div><div><strong>2010</strong><span>reopened to visitors</span></div></div>
+              <a class="btn" href="wilpattu.html">Explore Wilpattu <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </div>
 
-    <script src="./script.js"></script>
-    <script src="//unpkg.com/alpinejs" defer></script>
+          <div class="tabs__panel park-tab" role="tabpanel" id="panel-kumana" aria-labelledby="tab-kumana" tabindex="0" hidden>
+            <figure class="media"><img src="assets/img/leopard-resting.jpg" width="800" height="450" loading="lazy" decoding="async" alt="A leopard lying on a rock beside a tree trunk"></figure>
+            <div class="flow">
+              <h3 style="font-size:var(--step-3)">Kumana National Park</h3>
+              <p>Tucked into the far eastern corner of the island and part of the same ecosystem as Yala, Kumana was long celebrated as a bird haven, with many species nesting at Kumana Villu. Over the last decade, though, leopard sightings have surged.</p>
+              <p>Local legend paints the leopards of Lenama, an area within the park, as larger and fiercer than their neighbours. In reality they are the same magnificent cats, but Kumana's remoteness gives encounters here a rare sense of privacy, far from the crowds.</p>
+              <div class="park-tab__stats"><div><strong>Remote</strong><span>few vehicles</span></div><div><strong>Birds</strong><span>&amp; leopards</span></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="threats-title">
+      <div class="container">
+        <div class="section-head center" data-reveal>
+          <p class="eyebrow">Conservation challenges</p>
+          <h2 id="threats-title">What threatens <em>the leopard?</em></h2>
+        </div>
+
+        <article class="threat" aria-labelledby="threat1-title">
+          <figure class="threat__media media media--wide" data-clip>
+            <img src="assets/img/leopard-prowl.jpg" srcset="assets/img/leopard-prowl-sm.jpg 760w, assets/img/leopard-prowl.jpg 1024w" sizes="(min-width: 960px) 500px, 100vw" width="1024" height="557" loading="lazy" decoding="async" alt="A leopard walking towards the camera through grass">
+          </figure>
+          <div class="flow" data-reveal>
+            <p class="threat__label">Threat 01</p>
+            <h3 id="threat1-title" style="font-size:var(--step-3)">Illegal killing for body parts</h3>
+            <p>The killing of a fully grown male leopard at Udawalawe National Park raised alarm about leopards being hunted for their claws and teeth. With so few animals left, every loss weakens the population, and the illegal trade undermines years of conservation effort.</p>
+            <p class="mono">How the threat can be reduced</p>
+            <div class="accordion">
+              <details open>
+                <summary>Legal protection</summary>
+                <div class="accordion__body"><ul>
+                  <li>Leopards have been legally protected since 1964; a 2009 amendment classed them as a "strictly protected species".</li>
+                  <li>The law prohibits harming, injuring or killing leopards, and selling or trading their body parts.</li>
+                  <li>Offences are cognisable and non-bailable.</li>
+                </ul></div>
+              </details>
+              <details>
+                <summary>Enforcement challenges</summary>
+                <div class="accordion__body"><ul>
+                  <li>Despite strong laws, the Department of Wildlife Conservation is understaffed and struggles to protect species proactively.</li>
+                  <li>Police officers also hold enforcement powers but often lack specialist expertise and training.</li>
+                </ul></div>
+              </details>
+              <details>
+                <summary>Capacity building</summary>
+                <div class="accordion__body"><ul>
+                  <li>More staff and specialised training are needed within the Department.</li>
+                  <li>Training should cover genetic testing, wildlife forensics and presenting expert evidence in prosecutions.</li>
+                </ul></div>
+              </details>
+              <details>
+                <summary>Expert witnesses</summary>
+                <div class="accordion__body"><ul>
+                  <li>The 2009 amendment lets experienced officers act as expert witnesses in prosecutions. Further training would make the most of this provision.</li>
+                </ul></div>
+              </details>
+            </div>
+          </div>
+        </article>
+
+        <article class="threat" aria-labelledby="threat2-title">
+          <figure class="threat__media media media--wide" data-clip>
+            <img src="assets/img/leopard-rock.jpg" srcset="assets/img/leopard-rock-sm.jpg 760w, assets/img/leopard-rock.jpg 1000w" sizes="(min-width: 960px) 500px, 100vw" width="1000" height="667" loading="lazy" decoding="async" alt="A leopard lying on bare rock in a dry landscape">
+          </figure>
+          <div class="flow" data-reveal>
+            <p class="threat__label">Threat 02</p>
+            <h3 id="threat2-title" style="font-size:var(--step-3)">No comprehensive conservation plan</h3>
+            <p>Beyond illegal killing, leopards suffer from a lack of long-term planning. Despite their huge value to tourism, there is still no cohesive national plan of action to safeguard the species for future generations.</p>
+            <div class="callout"><p><strong>Endangered at home.</strong> The leopard's inclusion on Sri Lanka's National Red List highlights how threatened it is on the island, and how urgently action is needed.</p></div>
+            <p class="mono">How the threat can be reduced</p>
+            <div class="accordion">
+              <details open>
+                <summary>Bring tourism to the table</summary>
+                <div class="accordion__body"><ul>
+                  <li>Wildlife authorities and the tourism sector should plan together to protect leopards and sustain wildlife tourism.</li>
+                  <li>Actions must cover leopards both inside and outside protected areas.</li>
+                </ul></div>
+              </details>
+              <details>
+                <summary>Protect the whole population</summary>
+                <div class="accordion__body"><ul>
+                  <li>With fewer than 1,000 leopards left, urgent action is needed against intentional and accidental killing.</li>
+                  <li>Plans should span every ecological zone: the low-country wet and dry zones and the hill country.</li>
+                </ul></div>
+              </details>
+              <details>
+                <summary>Recognise its endangered status</summary>
+                <div class="accordion__body"><ul>
+                  <li>As an endemic subspecies, the Sri Lankan leopard needs urgent measures to prevent further decline.</li>
+                  <li>Its listing on the National Red List calls for immediate intervention.</li>
+                </ul></div>
+              </details>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="cta-band" data-reveal>
+          <img src="assets/img/leopards-tree-sm.jpg" width="760" height="507" loading="lazy" decoding="async" alt="">
+          <p class="eyebrow">Dive deeper</p>
+          <h2>Learn more and <em>make a difference.</em></h2>
+          <p>Explore further information on leopard conservation in Sri Lanka and discover practical ways you can help.</p>
+          <a class="btn" href="https://www.leopocon.org/" target="_blank" rel="noopener noreferrer">Visit Leopard Conservation ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-cta">
+        <div class="flow">
+          <p class="eyebrow">Field notes</p>
+          <h2>Stories from the wild, <em>once a month.</em></h2>
+        </div>
+        <form class="newsletter" data-newsletter novalidate>
+          <label class="visually-hidden" for="nl-email">Email address</label>
+          <div class="newsletter__row">
+            <input id="nl-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+            <button class="btn" type="submit">Subscribe</button>
+          </div>
+          <small>Sightings, conservation news and park guides. No spam, unsubscribe any time.</small>
+          <p class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Wildlife in Sri Lanka home page">
+            <img src="assets/logo.svg" alt="" width="40" height="40">
+            <span class="brand__text"><span class="brand__name" style="color:var(--on-dark)">Wildlife</span><span class="brand__sub">in Sri Lanka</span></span>
+          </a>
+          <p>Raising awareness of the island's extraordinary wildlife and the people working to protect it.</p>
+          <div class="socials">
+            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2.5A4.5 4.5 0 0 0 8 7.5V10H5.5v4H8v7h4v-7h3l.5-4H12V8a1 1 0 0 1 1-1h2z"/></svg></a>
+            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+            <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h4.5L20 20h-4.5zM20 4l-6.6 7.2M4 20l6.6-7.2"/></svg></a>
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V17M8 7.5v.01M12 17v-6.5M12 13.5a2.5 2.5 0 0 1 5 0V17"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="introduction.html">Introduction</a></li>
+            <li><a href="animals_in_srilanka.html">Animals of Sri Lanka</a></li>
+            <li><a href="sl_leopard.html">Sri Lankan leopards</a></li>
+            <li><a href="department.html">About the Department</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>National parks</h3>
+          <ul>
+            <li><a href="yala.html">Yala</a></li>
+            <li><a href="wilpattu.html">Wilpattu</a></li>
+            <li><a href="introduction.html#horton">Horton Plains</a></li>
+            <li><a href="introduction.html#hikkaduwa">Hikkaduwa Marine</a></li>
+            <li><a href="introduction.html#minneriya">Minneriya</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Resources</h3>
+          <ul>
+            <li><a href="https://www.dwc.gov.lk/" target="_blank" rel="noopener noreferrer">Dept. of Wildlife Conservation ↗</a></li>
+            <li><a href="https://www.iucnredlist.org/" target="_blank" rel="noopener noreferrer">IUCN Red List ↗</a></li>
+            <li><a href="https://www.worldwildlife.org/" target="_blank" rel="noopener noreferrer">World Wildlife Fund ↗</a></li>
+            <li><a href="https://www.panthera.org/" target="_blank" rel="noopener noreferrer">Panthera ↗</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <p class="footer-wordmark" aria-hidden="true">Sri Lanka</p>
+    <div class="container footer-bottom">
+      <span>© <span data-year>2025</span> Wildlife in Sri Lanka. A student web design project.</span>
+      <a class="back-to-top" href="#top">Back to top <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+    </div>
+  </footer>
 </body>
 </html>

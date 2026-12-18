@@ -1,221 +1,544 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB" class="no-js">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Animals In Sri Lanka</title>
-
-    <!--- Social Media Icons Link -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-
-    <!-- Add Favicon -->
-    <link rel="icon" href="./Images/logoico.ico" type="icon/ico">
-    <link rel="shortcut icon" href="./Images/logoico.ico" type="icon/ico">
-
-    <link href="./styles.css" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Animals of Sri Lanka: A field guide | Wildlife in Sri Lanka</title>
+  <meta name="description" content="Meet Sri Lanka's unique wildlife: endemic species like the blue magpie and purple-faced langur, plus an interactive field guide to the island's mammals, birds and reptiles.">
+  <meta name="theme-color" content="#0b120e">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Animals of Sri Lanka: A field guide | Wildlife in Sri Lanka">
+  <meta property="og:description" content="Meet Sri Lanka's unique wildlife: endemic species like the blue magpie and purple-faced langur, plus an interactive field guide to the island's mammals, birds and reptiles.">
+  <meta property="og:image" content="assets/img/toque-macaque.jpg">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Instrument+Sans:wght@400..600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
 </head>
-<body>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"></div>
 
-    <header id="header">
-        <!--adding the logo-->
-      
-       <!--Navigation Bar--> 
-       <section class="logo">
-           <a href="./index.html"><img class="logo" src="./Images/logopng-removebg.png" alt="w-logo" width="100px"></a>
-       </section>
-       
-       <nav>
-        <ul class="navlinks">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="introduction.html">Sri Lankan Wildlife Introduction</a></li>
-            <li><a href="department.html">Department of Wildlife Conservation</a></li>
-            <li><a href="sl_leopard.html">Sri Lankan Leopards</a></li>
-            <li><a href="animals_in_srilanka.html">Animals in Sri Lanka</a></li>
+  <header class="site-header">
+    <div class="container container--wide site-header__inner">
+      <a class="brand" href="index.html" aria-label="Wildlife in Sri Lanka home page">
+        <img src="assets/logo.svg" alt="" width="40" height="40">
+        <span class="brand__text"><span class="brand__name">Wildlife</span><span class="brand__sub">in Sri Lanka</span></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="introduction.html">Introduction</a></li>
+          <li><a href="animals_in_srilanka.html">Animals</a></li>
+          <li><a href="sl_leopard.html">Leopards</a></li>
+          <li><a href="department.html">The Department</a></li>
+          <li><a href="contact.html">Contact</a></li>
         </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn--sm btn--ghost" href="signup.html">Sign in</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu"><span></span></button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-nav" id="mobile-nav">
+    <nav aria-label="Mobile">
+      <ol>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="introduction.html">Introduction</a></li>
+        <li><a href="animals_in_srilanka.html">Animals</a></li>
+        <li><a href="sl_leopard.html">Leopards</a></li>
+        <li><a href="department.html">The Department</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="signup.html">Sign in</a></li>
+      </ol>
+      <div class="mobile-nav__foot"><span class="mono">7.8731° N · 80.7718° E</span><span>Protecting the island's wild heart</span></div>
     </nav>
-    <a class="contact" a href="signup.html" ><button>Login</button></a>
-        <section class="menubtn">
-            <input type="checkbox" role="button" aria-label="Display The Menu" class="menu">
-        </section>
-        <section class="dropdown_menu">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="introduction.html">Sri Lankan Wildlife Introduction</a></li>
-            <li><a href="department.html">Department of Wildlife Conservation</a></li>
-            <li><a href="sl_leopard.html">Sri Lankan Leopards</a></li>
-            <li><a href="animals_in_srilanka.html">Animals in Sri Lanka</a></li>
-            <li><a href="signup.html">Login</a></li>
-        </section>
-           <script>
-               const menu_btn = document.querySelector('.menubtn')
-               const menubtnICON = document.querySelector('.menu_btn input')
-               const dropmenu = document.querySelector('.dropdown_menu')
-    
-               menu_btn.onclick = function(){
-                   dropmenu.classList.toggle('open')
-                   const isOpen = dropmenu.classList.contains('open')
-               }
-           </script>
-      </header>
-
-<main>
-
-    <!-- Hero Banner -->
-<section class="banner-animalssl">
-    <section class="banner-animalssl">
-        <h1>Sri Lanka's Unique Wildlife: An Overview</h1>
-    </section>
-</section>
-
-<!-- Main Body -->
-
-<div x-data="{
-    animals: [],
-    editingAnimals: false,
-    fetchAnimalData: async function() {
-        const response = await fetch('./animals_in_srilanka.json');
-        const data = await response.json();
-        this.animals = data.indigenousAnimals;
-        // Retrieve data from local storage if available
-        const storedAnimals = localStorage.getItem('animals');
-        if (storedAnimals) {
-            this.animals = JSON.parse(storedAnimals);
-        }
-    },
-    editAnimals: function() {
-        this.editingAnimals = true;
-    },
-    saveAnimals: function() {
-        localStorage.setItem('animals', JSON.stringify(this.animals));
-        this.editingAnimals = false;
-    }
-}" x-init="fetchAnimalData">
-    <h1 id="sl-title">Indigenous Animals in Sri Lanka</h1>
-
-    <section class="image-container-sl">
-        <template x-for="animal in animals" :key="animal.id">
-            <section class="image-wrapper-sl">
-                <img :src="animal.image" :alt="animal.alt">
-                <section class="content-container">
-                    <h2 x-text="animal.name"></h2>
-                    <h3><i x-text="animal.scientificName"></i></h3>
-                    <p x-text="animal.description" x-show="!editingAnimals"></p>
-                    <textarea x-model="animal.description" x-show="editingAnimals"></textarea>
-                    <section class="custom-read-more-container">
-                        <button class="custom-glow-on-hover" @click="editAnimals" x-show="!editingAnimals">Edit</button>
-                        <button class="custom-glow-on-hover" @click="saveAnimals" x-show="editingAnimals">Save</button>
-                    </section>
-                </section>
-            </section>
-        </template>
-    </section>
-</div>
-
-
-<!-- Parks Attached Links -->
-
-<div x-data="{
-    parks: [],
-    editingParks: false,
-    fetchParkData: async function() {
-        const response = await fetch('./animals_in_srilanka.json');
-        const data = await response.json();
-        this.parks = data.nationalParks;
-        // Retrieve data from local storage if available
-        const storedParks = localStorage.getItem('parks');
-        if (storedParks) {
-            this.parks = JSON.parse(storedParks);
-        }
-    },
-    editParks: function() {
-        this.editingParks = true;
-    },
-    saveParks: function() {
-        localStorage.setItem('parks', JSON.stringify(this.parks));
-        this.editingParks = false;
-    }
-}" x-init="fetchParkData">
-    <h1 id="parks-link-title">Explore Sri Lanka's Breathtaking National Parks</h1>
-
-    <section class="parks-container">
-        <template x-for="park in parks" :key="park.id">
-            <section class="parks-link">
-                <img :src="park.image" :alt="park.alt">
-                <h2 x-text="park.name"></h2>
-                <p x-text="park.description" x-show="!editingParks"></p>
-                <textarea x-model="park.description" x-show="editingParks"></textarea>
-                <section class="parks-btn">
-                    <a :href="park.link" class="parks-glow-btn">Visit Page</a>
-                </section>
-            </section>
-        </template>
-        <button class="custom-glow-on-hover" @click="editParks" x-show="!editingParks">Edit</button>
-        <button class="custom-glow-on-hover" @click="saveParks" x-show="editingParks">Save</button>
-    </section>
-</div>
-
-</main>
-
-<!-- Footer -->  
-
-<footer>
-    <section class="footer">
-        <section class="row-socials">
-            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">
-                <i class="fab fa-facebook-square"></i></a>
-
-            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">
-                <i class="fa-brands fa-instagram"></i></a>
-
-            <a href="https://www.x.com" target="_blank" rel="noopener noreferrer">
-                <i class="fa-brands fa-square-x-twitter"></i></a>
-
-            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">
-                <i class="fa-brands fa-linkedin"></i></a>
-        </section>
-        
-        <section class="row-links">
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="services">Our Services</a></li>
-                <li><a href="department.html">About Us</a></li>
-                <li><a href="tos">Terms & Conditions</a></li>
-                <li><a href="#">Contact Us</a></li>
-            </ul>
-        </section>
-
-<!--- Newsletter --->
-      
-<div class="container">
-
-    <h2 id="newltr-hd">Subscribe to Our Newsletter</h2>
-
-      <form x-data="newsletterForm()" x-on:submit.prevent="subscribe">
-        <input type="text" placeholder="Enter Email address" x-model="email" required>
-        <input type="submit" value="Subscribe">
-      </form>
-
   </div>
-        
-        <section class="row">
-            &copy; 2023 Wildlife in Sri Lanka. All rights reserved. 
-        </section>
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="page-hero__media">
+        <img src="assets/img/toque-macaque.jpg" srcset="assets/img/toque-macaque-sm.jpg 760w, assets/img/toque-macaque.jpg 1800w" sizes="100vw" width="1800" height="1200" alt="A toque macaque sitting on a tiled rooftop at the forest edge" fetchpriority="high" decoding="async">
+      </div>
+      <div class="container">
+        <div class="page-hero__content">
+          <ol class="breadcrumb fade-up" style="--d:.1s" aria-label="Breadcrumb"><li><a href="index.html">Home</a></li><li aria-current="page">Animals</li></ol>
+          <p class="eyebrow fade-up" style="--d:.2s">An overview</p>
+          <h1 id="page-title" class="reveal-lines"><span class="line"><span style="--i:0">Sri Lanka's</span></span><span class="line"><span style="--i:1"><em>unique</em> wildlife.</span></span></h1>
+          <p class="fade-up" style="--d:.7s">Isolated from the mainland for thousands of years, the island has evolved species found nowhere else. Meet the residents, and find out where to see them.</p>
+        </div>
+      </div>
+      <span class="page-hero__caption">Toque macaque · Endemic to Sri Lanka</span>
     </section>
 
-<!-- Fauna & Flora International (FFI) -->
-<!-- https://www.fauna-flora.org/ -->
+    <section class="section" id="endemics" aria-labelledby="endemics-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div class="flow" data-reveal>
+            <p class="eyebrow">Found nowhere else</p>
+            <h2 id="endemics-title">Indigenous animals <em>of Sri Lanka.</em></h2>
+          </div>
+          <p class="lede" data-reveal>Four ambassadors for the island's endemic wildlife, each one a reason the world counts Sri Lanka among its most precious biodiversity hotspots.</p>
+        </div>
 
-<!-- Biodiversity Heritage Library -->
-<!-- https://www.biodiversitylibrary.org/ -->
+        <div class="feature-list">
+          <article class="feature" aria-labelledby="sp-magpie">
+            <div class="feature__media" data-reveal="scale"><span class="feature__num" aria-hidden="true">01</span><figure class="media"><img src="assets/img/blue-magpie.jpg" srcset="assets/img/blue-magpie-sm.jpg 760w, assets/img/blue-magpie.jpg 1000w" sizes="(min-width: 900px) 50vw, 100vw" width="1000" height="667" loading="lazy" decoding="async" alt="A Sri Lanka blue magpie perched on a mossy branch"></figure></div>
+            <div class="feature__body" data-reveal>
+              <span class="tag tag--endemic">Endemic bird</span>
+              <h3 id="sp-magpie" style="font-size:var(--step-3)">The Sri Lanka blue magpie</h3>
+              <p class="sci">Urocissa ornata</p>
+              <p>Brilliant cobalt-blue with a rich chestnut head and a coral-red bill and eye-ring, the blue magpie is one of the most striking birds in Asia. It lives in the tall, wet rainforests of the south-west (Sinharaja is the classic place to see it), usually in small, noisy family parties.</p>
+              <p>It hunts insects, frogs and small lizards among the foliage and often leads the mixed flocks of birds that move through the forest together. Because it depends on undisturbed rainforest, it is listed as Vulnerable.</p>
+            </div>
+          </article>
+          <article class="feature" aria-labelledby="sp-langur">
+            <div class="feature__media" data-reveal="scale"><span class="feature__num" aria-hidden="true">02</span><figure class="media"><img src="assets/img/purple-faced-langur.jpg" srcset="assets/img/purple-faced-langur-sm.jpg 760w, assets/img/purple-faced-langur.jpg 1040w" sizes="(min-width: 900px) 50vw, 100vw" width="1040" height="692" loading="lazy" decoding="async" alt="A purple-faced langur sitting in a tree with pale whiskers framing its dark face"></figure></div>
+            <div class="feature__body" data-reveal>
+              <span class="tag tag--endemic">Endemic mammal</span>
+              <h3 id="sp-langur" style="font-size:var(--step-3)">The purple-faced langur</h3>
+              <p class="sci">Trachypithecus vetulus</p>
+              <p>A shy, leaf-eating monkey with a dark face framed by long, pale whiskers. Its specialised, multi-chambered stomach lets it digest mature leaves that most animals cannot.</p>
+              <p>Several distinct forms live in different parts of the island, from lowland rainforest to misty highland forest. Clearing of its forest home has left many troops stranded in small fragments, and the species is now listed as Endangered.</p>
+            </div>
+          </article>
+          <article class="feature" aria-labelledby="sp-hornbill">
+            <div class="feature__media" data-reveal="scale"><span class="feature__num" aria-hidden="true">03</span><figure class="media"><img src="assets/img/grey-hornbill.jpg" srcset="assets/img/grey-hornbill-sm.jpg 760w, assets/img/grey-hornbill.jpg 1272w" sizes="(min-width: 900px) 50vw, 100vw" width="1272" height="954" loading="lazy" decoding="async" alt="A Sri Lanka grey hornbill perched on a branch"></figure></div>
+            <div class="feature__body" data-reveal>
+              <span class="tag tag--endemic">Endemic bird</span>
+              <h3 id="sp-hornbill" style="font-size:var(--step-3)">The Sri Lanka grey hornbill</h3>
+              <p class="sci">Ocyceros gingalensis</p>
+              <p>Found in lowland forests across the island, this hornbill is an important seed-disperser, feeding mainly on figs and other fruit while snapping up the occasional insect or lizard.</p>
+              <p>Its breeding behaviour is extraordinary: the female seals herself inside a tree hollow with mud and droppings, leaving only a narrow slit. For weeks the male delivers every meal through that slit while she incubates the eggs and raises the chicks.</p>
+            </div>
+          </article>
+          <article class="feature" aria-labelledby="sp-leopard">
+            <div class="feature__media" data-reveal="scale"><span class="feature__num" aria-hidden="true">04</span><figure class="media"><img src="assets/img/leopard-resting.jpg" width="800" height="450" loading="lazy" decoding="async" alt="A Sri Lankan leopard lying on a rock"></figure></div>
+            <div class="feature__body" data-reveal>
+              <span class="tag tag--endemic">Endemic subspecies</span>
+              <h3 id="sp-leopard" style="font-size:var(--step-3)">The Sri Lankan leopard</h3>
+              <p class="sci">Panthera pardus kotiya</p>
+              <p>The island's apex predator and a subspecies found only here. Without tigers or lions to compete with, Sri Lankan leopards are often bolder and more active by day than leopards elsewhere.</p>
+              <p>Fewer than 1,000 are thought to remain, threatened by poaching, snares and the loss of habitat outside protected areas.</p>
+              <p><a class="link-arrow" href="sl_leopard.html">Read the full leopard story <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-<!-- Encyclopedia of Life (EOL) -->
-<!-- https://eol.org/ -->
+    <section class="section section--paper2" id="guide" aria-labelledby="guide-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div class="flow" data-reveal>
+            <p class="eyebrow">Interactive field guide</p>
+            <h2 id="guide-title">Who's who <em>in the wild.</em></h2>
+          </div>
+          <p class="lede" data-reveal>Filter by group, search by name and flip any card for field notes. Status shows each species' IUCN Red List category.</p>
+        </div>
 
-<!-- National Institute of Fundamental Studies, Sri Lanka -->
-<!-- https://www.nifs.ac.lk/ -->
-    
-</footer>
+        <div data-guide>
+          <div class="guide-toolbar" data-reveal>
+            <div class="guide-filters" role="group" aria-label="Filter species">
+              <button class="chip" type="button" data-filter="all" aria-pressed="true">All <span class="count"></span></button>
+              <button class="chip" type="button" data-filter="mammal" aria-pressed="false">Mammals <span class="count"></span></button>
+              <button class="chip" type="button" data-filter="bird" aria-pressed="false">Birds <span class="count"></span></button>
+              <button class="chip" type="button" data-filter="reptile" aria-pressed="false">Reptiles <span class="count"></span></button>
+              <button class="chip" type="button" data-filter="marine" aria-pressed="false">Marine <span class="count"></span></button>
+              <button class="chip" type="button" data-filter="endemic" aria-pressed="false">Endemic <span class="count"></span></button>
+            </div>
+            <label class="search">
+              <span class="visually-hidden">Search species</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+              <input type="search" placeholder="Search e.g. turtle, Panthera…" autocomplete="off">
+            </label>
+          </div>
+          <p class="visually-hidden" aria-live="polite" data-result-count></p>
+          <div class="species-grid">
+            <article class="species" data-tags="mammal endemic" data-reveal>
+              <div class="species__inner">
+                <div class="species__face species__front">
+                  <img src="assets/img/leopard-resting.jpg" width="760" height="428" loading="lazy" decoding="async" alt="Sri Lankan leopard">
+                  <div class="species__tags"><span class="tag tag--endemic">Endemic</span><span class="tag tag--light"></span></div>
+                  <div class="species__caption"><h3>Sri Lankan leopard</h3><p class="sci">Panthera pardus kotiya</p></div>
+                  <button class="species__flip" type="button" aria-expanded="false" aria-label="Show facts about the sri lankan leopard"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.4-6.4L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.4 6.4L3 16M3 21v-5h5"/></svg></button>
+                </div>
+                <div class="species__face species__back">
+                  <p class="eyebrow">Field notes</p>
+                  <h3>Sri Lankan leopard</h3>
+                  <p>An endemic subspecies and the island's apex predator. With no larger cats to compete with, it is often active by day and comfortable in the open.</p>
+                  <dl><dt>Status</dt><dd>Endangered (national)</dd><dt>Habitat</dt><dd>Dry-zone parks, forest, hills</dd><dt>Diet</dt><dd>Deer, boar, monkeys</dd></dl>
+                  <button class="species__flip" type="button" aria-expanded="false" aria-label="Back to the photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.4-6.4L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.4 6.4L3 16M3 21v-5h5"/></svg></button>
+                </div>
+              </div>
+            </article>
+            <article class="species" data-tags="mammal endemic" data-reveal>
+              <div class="species__inner">
+                <div class="species__face species__front">
+                  <img src="assets/img/elephants-river.jpg" width="612" height="408" loading="lazy" decoding="async" alt="Sri Lankan elephant">
+                  <div class="species__tags"><span class="tag tag--endemic">Endemic</span><span class="tag tag--light"></span></div>
+                  <div class="species__caption"><h3>Sri Lankan elephant</h3><p class="sci">Elephas maximus maximus</p></div>
+                  <button class="species__flip" type="button" aria-expanded="false" aria-label="Show facts about the sri lankan elephant"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.4-6.4L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.4 6.4L3 16M3 21v-5h5"/></svg></button>
+                </div>
+                <div class="species__face species__back">
+                  <p class="eyebrow">Field notes</p>
+                  <h3>Sri Lankan elephant</h3>
+                  <p>The largest of the Asian elephant subspecies. Herds can live for 60 years or more and gather in their hundreds at Minneriya each dry season.</p>
+                  <dl><dt>Status</dt><dd>Endangered</dd><dt>Habitat</dt><dd>Grassland, forest, reservoirs</dd><dt>Diet</dt><dd>Grasses, leaves, fruit, bark</dd></dl>
+                  <button class="species__flip" type="button" aria-expanded="false" aria-label="Back to the photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.4-6.4L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.4 6.4L3 16M3 21v-5h5"/></svg></button>
+                </div>
+              </div>
+            </article>
+            <article class="species" data-tags="mammal endemic" data-reveal>
+              <div class="species__inner">
+                <div class="species__face species__front">
+                  <img src="assets/img/sloth-bear-sm.jpg" width="760" height="507" loading="lazy" decoding="async" alt="Sri Lankan sloth bear">
+                  <div class="species__tags"><span class="tag tag--endemic">Endemic</span><span class="tag tag--light"></span></div>
+                  <div class="species__caption"><h3>Sri Lankan sloth bear</h3><p class="sci">Melursus ursinus inornatus</p></div>
+                  <button class="species__flip" type="button" aria-expanded="false" aria-label="Show facts about the sri lankan sloth bear"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.4-6.4L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.4 6.4L3 16M3 21v-5h5"/></svg></button>
+                </div>
+                <div class="species__face species__back">
+                  <p class="eyebrow">Field notes</p>
+                  <h3>Sri Lankan sloth bear</h3>
+                  <p>A shaggy, short-sighted bear with a pale V on its chest. It sucks termites from their mounds with remarkable force â€” and a gap where front teeth would be.</p>
+                  <dl><dt>Status</dt><dd>Vulnerable</dd><dt>Habitat</dt><dd>Dry-zone forest and scrub</dd><dt>Diet</dt><dd>Termites, ants, fruit</dd></dl>
+                  <button class="species__flip" type="button" aria-expanded="false" aria-label="Back to the photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.4-6.4L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.4 6.4L3 16M3 21v-5h5"/></svg></button>
+                </div>
+              </div>
+            </article>
+            <article class="species" data-tags="mammal endemic" data-reveal>
+              <div class="species__inner">
+                <div class="species__face species__front">
+                  <img src="assets/img/purple-faced-langur-sm.jpg" width="760" height="506" loading="lazy" decoding="async" alt="Purple-faced langur">
+                  <div class="species__tags"><span class="tag tag--endemic">Endemic</span><span class="tag tag--light"></span></div>
+                  <div class="species__caption"><h3>Purple-faced langur</h3><p class="sci">Trachypithecus vetulus</p></div>
+                  <button class="species__flip" type="button" aria-expanded="false" aria-label="Show facts about the purple-faced langur"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.4-6.4L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.4 6.4L3 16M3 21v-5h5"/></svg></button>
+                </div>
+                <div class="species__face species__back">
+                  <p class="eyebrow">Field notes</p>
+                  <h3>Purple-faced langur</h3>
+                  <p>A shy leaf-eating monkey found only in Sri Lanka, with a dark face framed by pale whiskers. Habitat loss has pushed it into fragmented forest patches.</p>
+                  <dl><dt>Status</dt><dd>Endangered</dd><dt>Habitat</dt><dd>Wet-zone forest, gardens</dd><dt>Diet</dt><dd>Leaves, fruit, flowers</dd></dl>
+                  <button class="species__flip" type="button" aria-expanded="false" aria-label="Back to the photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.4-6.4L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.4 6.4L3 16M3 21v-5h5"/></svg></button>
+                </div>
+              </div>
+            </article>
+            <article class="species" data-tags="mammal endemic" data-reveal>
+              <div class="species__inner">
+                <div class="species__face species__front">
+                  <img src="assets/img/toque-macaque-sm.jpg" width="760" height="507" loading="lazy" decoding="async" alt="Toque macaque">
+                  <div class="species__tags"><span class="tag tag--endemic">Endemic</span><span class="tag tag--light"></span></div>
+                  <div class="species__caption"><h3>Toque macaque</h3><p class="sci">Macaca sinica</p></div>
+                  <button class="species__flip" type="button" aria-expanded="false" aria-label="Show facts about the toque macaque"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.4-6.4L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.4 6.4L3 16M3 21v-5h5"/></svg></button>
+                </div>
+                <div class="species__face species__back">
+                  <p class="eyebrow">Field notes</p>
+                  <h3>Toque macaque</h3>
+                  <p>Named for the swirl of hair on its crown, like a brimless toque hat. Troops live by strict hierarchies, and young macaques inherit their mother's rank.</p>
+                  <dl><dt>Status</dt><dd>Endangered</dd><dt>Habitat</dt><dd>Forests across the island</dd><dt>Diet</dt><dd>Fruit, seeds, insects</dd></dl>
+                  <button class="species__flip" type="button" aria-expanded="false" aria-label="Back to the photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.4-6.4L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.4 6.4L3 16M3 21v-5h5"/></svg></button>
+                </div>
+              </div>
+            </article>
+            <article class="species" data-tags="mammal" data-reveal>
+              <div class="species__inner">
+                <div class="species__face species__front">
+                  <img src="assets/img/grey-langurs-sm.jpg" width="760" height="735" loading="lazy" decoding="async" alt="Tufted grey langur">
+                  <div class="species__tags"><span class="tag tag--light"></span></div>
+                  <div class="species__caption"><h3>Tufted grey langur</h3><p class="sci">Semnopithecus priam</p></div>
+                  <button class="species__flip" type="button" aria-expanded="false" aria-label="Show facts about the tufted grey langur"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.4-6.4L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.4 6.4L3 16M3 21v-5h5"/></svg></button>
+                </div>
+                <div class="species__face species__back">
+                  <p class="eyebrow">Field notes</p>
+                  <h3>Tufted grey langur</h3>
+                  <p>A graceful grey monkey with a distinctive crest. Troops are common around Minneriya, Polonnaruwa and ancient temple grounds.</p>
+                  <dl><dt>Status</dt><dd>Near Threatened</dd><dt>Habitat</dt><dd>Dry-zone forest and temples</dd><dt>Diet</dt><dd>Leaves, fruit, shoots</dd></dl>
+                  <button class="species__flip" type="button" aria-expanded="false" aria-label="Back to the photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.4-6.4L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.4 6.4L3 16M3 21v-5h5"/></svg></button>
+                </div>
+              </div>
+            </article>
+            <article class="species" data-tags="mammal" data-reveal>
+              <div class="species__inner">
+                <div class="species__face species__front">
+                  <img src="assets/img/sambar-deer-sm.jpg" width="760" height="570" loading="lazy" decoding="async" alt="Sambar deer">
+                  <div class="species__tags"><span class="tag tag--light"></span></div>
+                  <div class="species__caption"><h3>Sambar deer</h3><p class="sci">Rusa unicolor</p></div>
+                  <button class="species__flip" type="button" aria-expanded="false" aria-label="Show facts about the sambar deer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.4-6.4L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.4 6.4L3 16M3 21v-5h5"/></svg></button>
+                </div>
+                <div class="species__face species__back">
+                  <p class="eyebrow">Field notes</p>
+                  <h3>Sambar deer</h3>
+                  <p>One of the largest deer in the world. Herds graze the open plains of Horton Plains at dawn and dusk.</p>
+                  <dl><dt>Status</dt><dd>Vulnerable</dd><dt>Habitat</dt><dd>Highland grassland, forest</dd><dt>Diet</dt><dd>Grasses, leaves, fruit</dd></dl>
+                  <button class="species__flip" type="button" aria-expanded="false" aria-label="Back to the photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.4-6.4L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.4 6.4L3 16M3 21v-5h5"/></svg></button>
+                </div>
+              </div>
+            </article>
+            <article class="species" data-tags="mammal" data-reveal>
+              <div class="species__inner">
+                <div class="species__face species__front">
+                  <img src="assets/img/spotted-deer-sm.jpg" width="760" height="570" loading="lazy" decoding="async" alt="Spotted deer">
+                  <div class="species__tags"><span class="tag tag--light"></span></div>
+                  <div class="species__caption"><h3>Spotted deer</h3><p class="sci">Axis axis ceylonensis</p></div>
+                  <button class="species__flip" type="button" aria-expanded="false" aria-label="Show facts about the spotted deer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.4-6.4L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.4 6.4L3 16M3 21v-5h5"/></svg></button>
+                </div>
+                <div class="species__face species__back">
+                  <p class="eyebrow">Field notes</p>
+                  <h3>Spotted deer</h3>
+                  <p>Herds of chital are a constant sight in Yala and Wilpattu â€” and a favourite prey of the leopard. They often follow langurs to pick up dropped fruit.</p>
+                  <dl><dt>Status</dt><dd>Least Concern</dd><dt>Habitat</dt><dd>Dry-zone forest edges</dd><dt>Diet</dt><dd>Grasses and leaves</dd></dl>
+                  <button class="species__flip" type="button" aria-expanded="false" aria-label="Back to the photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.4-6.4L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.4 6.4L3 16M3 21v-5h5"/></svg></button>
+                </div>
+              </div>
+            </article>
+            <article class="species" data-tags="bird endemic" data-reveal>
+              <div class="species__inner">
+                <div class="species__face species__front">
+                  <img src="assets/img/blue-magpie-sm.jpg" width="760" height="507" loading="lazy" decoding="async" alt="Sri Lanka blue magpie">
+                  <div class="species__tags"><span class="tag tag--endemic">Endemic</span><span class="tag tag--light"></span></div>
+                  <div class="species__caption"><h3>Sri Lanka blue magpie</h3><p class="sci">Urocissa ornata</p></div>
+                  <button class="species__flip" type="button" aria-expanded="false" aria-label="Show facts about the sri lanka blue magpie"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.4-6.4L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.4 6.4L3 16M3 21v-5h5"/></svg></button>
+                </div>
+                <div class="species__face species__back">
+                  <p class="eyebrow">Field notes</p>
+                  <h3>Sri Lanka blue magpie</h3>
+                  <p>A dazzling blue bird with a chestnut head and coral-red bill, usually seen in noisy family groups in rainforests such as Sinharaja.</p>
+                  <dl><dt>Status</dt><dd>Vulnerable</dd><dt>Habitat</dt><dd>Wet-zone rainforest</dd><dt>Diet</dt><dd>Insects, frogs, lizards</dd></dl>
+                  <button class="species__flip" type="button" aria-expanded="false" aria-label="Back to the photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.4-6.4L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.4 6.4L3 16M3 21v-5h5"/></svg></button>
+                </div>
+              </div>
+            </article>
+            <article class="species" data-tags="bird endemic" data-reveal>
+              <div class="species__inner">
+                <div class="species__face species__front">
+                  <img src="assets/img/grey-hornbill-sm.jpg" width="760" height="570" loading="lazy" decoding="async" alt="Sri Lanka grey hornbill">
+                  <div class="species__tags"><span class="tag tag--endemic">Endemic</span><span class="tag tag--light"></span></div>
+                  <div class="species__caption"><h3>Sri Lanka grey hornbill</h3><p class="sci">Ocyceros gingalensis</p></div>
+                  <button class="species__flip" type="button" aria-expanded="false" aria-label="Show facts about the sri lanka grey hornbill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.4-6.4L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.4 6.4L3 16M3 21v-5h5"/></svg></button>
+                </div>
+                <div class="species__face species__back">
+                  <p class="eyebrow">Field notes</p>
+                  <h3>Sri Lanka grey hornbill</h3>
+                  <p>When nesting, the female seals herself into a tree hollow with mud, leaving a slit through which the male passes her food.</p>
+                  <dl><dt>Status</dt><dd>Least Concern</dd><dt>Habitat</dt><dd>Lowland forest</dd><dt>Diet</dt><dd>Fruit, especially figs</dd></dl>
+                  <button class="species__flip" type="button" aria-expanded="false" aria-label="Back to the photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.4-6.4L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.4 6.4L3 16M3 21v-5h5"/></svg></button>
+                </div>
+              </div>
+            </article>
+            <article class="species" data-tags="bird" data-reveal>
+              <div class="species__inner">
+                <div class="species__face species__front">
+                  <img src="assets/img/bee-eaters-sm.jpg" width="760" height="449" loading="lazy" decoding="async" alt="Green bee-eater">
+                  <div class="species__tags"><span class="tag tag--light"></span></div>
+                  <div class="species__caption"><h3>Green bee-eater</h3><p class="sci">Merops orientalis</p></div>
+                  <button class="species__flip" type="button" aria-expanded="false" aria-label="Show facts about the green bee-eater"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.4-6.4L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.4 6.4L3 16M3 21v-5h5"/></svg></button>
+                </div>
+                <div class="species__face species__back">
+                  <p class="eyebrow">Field notes</p>
+                  <h3>Green bee-eater</h3>
+                  <p>A slender emerald bird that sallies from a perch to snap up insects mid-air, then beats stinging prey against a branch before eating it.</p>
+                  <dl><dt>Status</dt><dd>Least Concern</dd><dt>Habitat</dt><dd>Open country, scrub</dd><dt>Diet</dt><dd>Bees and flying insects</dd></dl>
+                  <button class="species__flip" type="button" aria-expanded="false" aria-label="Back to the photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.4-6.4L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.4 6.4L3 16M3 21v-5h5"/></svg></button>
+                </div>
+              </div>
+            </article>
+            <article class="species" data-tags="bird" data-reveal>
+              <div class="species__inner">
+                <div class="species__face species__front">
+                  <img src="assets/img/painted-storks-sm.jpg" width="760" height="425" loading="lazy" decoding="async" alt="Painted stork">
+                  <div class="species__tags"><span class="tag tag--light"></span></div>
+                  <div class="species__caption"><h3>Painted stork</h3><p class="sci">Mycteria leucocephala</p></div>
+                  <button class="species__flip" type="button" aria-expanded="false" aria-label="Show facts about the painted stork"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.4-6.4L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.4 6.4L3 16M3 21v-5h5"/></svg></button>
+                </div>
+                <div class="species__face species__back">
+                  <p class="eyebrow">Field notes</p>
+                  <h3>Painted stork</h3>
+                  <p>Pink-tinged plumes and a waxy yellow bill make this wader unmistakable. It feeds by sweeping its half-open bill through shallow water.</p>
+                  <dl><dt>Status</dt><dd>Near Threatened</dd><dt>Habitat</dt><dd>Lagoons, tanks, wetlands</dd><dt>Diet</dt><dd>Fish, frogs</dd></dl>
+                  <button class="species__flip" type="button" aria-expanded="false" aria-label="Back to the photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.4-6.4L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.4 6.4L3 16M3 21v-5h5"/></svg></button>
+                </div>
+              </div>
+            </article>
+            <article class="species" data-tags="bird" data-reveal>
+              <div class="species__inner">
+                <div class="species__face species__front">
+                  <img src="assets/img/peacock-display-sm.jpg" width="760" height="464" loading="lazy" decoding="async" alt="Indian peafowl">
+                  <div class="species__tags"><span class="tag tag--light"></span></div>
+                  <div class="species__caption"><h3>Indian peafowl</h3><p class="sci">Pavo cristatus</p></div>
+                  <button class="species__flip" type="button" aria-expanded="false" aria-label="Show facts about the indian peafowl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.4-6.4L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.4 6.4L3 16M3 21v-5h5"/></svg></button>
+                </div>
+                <div class="species__face species__back">
+                  <p class="eyebrow">Field notes</p>
+                  <h3>Indian peafowl</h3>
+                  <p>Common in Yala, where males fan their famous iridescent trains during the breeding season. They roost high in trees at night.</p>
+                  <dl><dt>Status</dt><dd>Least Concern</dd><dt>Habitat</dt><dd>Dry-zone forest and scrub</dd><dt>Diet</dt><dd>Seeds, insects, small reptiles</dd></dl>
+                  <button class="species__flip" type="button" aria-expanded="false" aria-label="Back to the photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.4-6.4L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.4 6.4L3 16M3 21v-5h5"/></svg></button>
+                </div>
+              </div>
+            </article>
+            <article class="species" data-tags="reptile" data-reveal>
+              <div class="species__inner">
+                <div class="species__face species__front">
+                  <img src="assets/img/yala-crocodile-sm.jpg" width="700" height="475" loading="lazy" decoding="async" alt="Saltwater crocodile">
+                  <div class="species__tags"><span class="tag tag--light"></span></div>
+                  <div class="species__caption"><h3>Saltwater crocodile</h3><p class="sci">Crocodylus porosus</p></div>
+                  <button class="species__flip" type="button" aria-expanded="false" aria-label="Show facts about the saltwater crocodile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.4-6.4L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.4 6.4L3 16M3 21v-5h5"/></svg></button>
+                </div>
+                <div class="species__face species__back">
+                  <p class="eyebrow">Field notes</p>
+                  <h3>Saltwater crocodile</h3>
+                  <p>The largest living reptile, which can live for 70 years or more. Often seen basking on the banks of Yala's lagoons.</p>
+                  <dl><dt>Status</dt><dd>Least Concern</dd><dt>Habitat</dt><dd>Lagoons, estuaries, rivers</dd><dt>Diet</dt><dd>Fish, birds, mammals</dd></dl>
+                  <button class="species__flip" type="button" aria-expanded="false" aria-label="Back to the photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.4-6.4L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.4 6.4L3 16M3 21v-5h5"/></svg></button>
+                </div>
+              </div>
+            </article>
+            <article class="species" data-tags="reptile marine" data-reveal>
+              <div class="species__inner">
+                <div class="species__face species__front">
+                  <img src="assets/img/leatherback-turtle-sm.jpg" width="760" height="507" loading="lazy" decoding="async" alt="Leatherback turtle">
+                  <div class="species__tags"><span class="tag tag--light">Reptile</span></div>
+                  <div class="species__caption"><h3>Leatherback turtle</h3><p class="sci">Dermochelys coriacea</p></div>
+                  <button class="species__flip" type="button" aria-expanded="false" aria-label="Show facts about the leatherback turtle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.4-6.4L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.4 6.4L3 16M3 21v-5h5"/></svg></button>
+                </div>
+                <div class="species__face species__back">
+                  <p class="eyebrow">Field notes</p>
+                  <h3>Leatherback turtle</h3>
+                  <p>The largest living turtle, with a flexible, leathery shell instead of hard plates. It crosses entire oceans before returning to nest on tropical beaches.</p>
+                  <dl><dt>Status</dt><dd>Vulnerable</dd><dt>Habitat</dt><dd>Open ocean, southern beaches</dd><dt>Diet</dt><dd>Jellyfish</dd></dl>
+                  <button class="species__flip" type="button" aria-expanded="false" aria-label="Back to the photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.4-6.4L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.4 6.4L3 16M3 21v-5h5"/></svg></button>
+                </div>
+              </div>
+            </article>
+            <article class="species" data-tags="reptile marine" data-reveal>
+              <div class="species__inner">
+                <div class="species__face species__front">
+                  <img src="assets/img/sea-turtle.jpg" width="500" height="333" loading="lazy" decoding="async" alt="Green turtle">
+                  <div class="species__tags"><span class="tag tag--light">Reptile</span></div>
+                  <div class="species__caption"><h3>Green turtle</h3><p class="sci">Chelonia mydas</p></div>
+                  <button class="species__flip" type="button" aria-expanded="false" aria-label="Show facts about the green turtle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.4-6.4L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.4 6.4L3 16M3 21v-5h5"/></svg></button>
+                </div>
+                <div class="species__face species__back">
+                  <p class="eyebrow">Field notes</p>
+                  <h3>Green turtle</h3>
+                  <p>A gentle grazer of seagrass meadows, often seen around Hikkaduwa's reef. Named for the green colour of its body fat, not its shell.</p>
+                  <dl><dt>Status</dt><dd>Endangered</dd><dt>Habitat</dt><dd>Reefs and seagrass beds</dd><dt>Diet</dt><dd>Seagrass, algae</dd></dl>
+                  <button class="species__flip" type="button" aria-expanded="false" aria-label="Back to the photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.4-6.4L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.4 6.4L3 16M3 21v-5h5"/></svg></button>
+                </div>
+              </div>
+            </article>
+          </div>
+          <p class="empty-state" hidden>No species match that search. Try "deer", "bird" or a scientific name.</p>
+        </div>
+      </div>
+    </section>
 
-    <script src="./script.js"></script>
-    <script src="//unpkg.com/alpinejs" defer></script>
+    <section class="section" id="parks" aria-labelledby="parks-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div class="flow" data-reveal>
+            <p class="eyebrow">Where to see them</p>
+            <h2 id="parks-title">Explore the breathtaking <em>national parks.</em></h2>
+          </div>
+          <p class="lede" data-reveal>The two oldest national parks in the country, and two very different ways to meet Sri Lanka's wildlife.</p>
+        </div>
+        <div class="cards" data-stagger style="grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))">
+          <article class="card card--link" data-reveal>
+            <span class="tag tag--light card__index">South-east · Est. 1938</span>
+            <div class="card__media"><img src="assets/img/sloth-bear-sm.jpg" width="760" height="507" loading="lazy" decoding="async" alt="A sloth bear standing on a rock in Yala"></div>
+            <div class="card__body">
+              <h3>Yala National Park</h3>
+              <p>Rock outcrops, lagoons and coastal dunes, and one of the highest densities of leopards anywhere on Earth. Home to 44 mammal and 215 bird species.</p>
+              <div class="card__foot"><a class="btn btn--dark stretched" href="yala.html">Visit page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+            </div>
+          </article>
+          <article class="card card--link" data-reveal>
+            <span class="tag tag--light card__index">North-west · Est. 1938</span>
+            <div class="card__media"><img src="assets/img/wilpattu-sambar-sm.jpg" width="760" height="505" loading="lazy" decoding="async" alt="A sambar stag standing at the edge of Wilpattu's forest"></div>
+            <div class="card__body">
+              <h3>Wilpattu National Park</h3>
+              <p>Sri Lanka's largest park: dense forest dotted with sand-rimmed natural lakes, or <em>villus</em>, where leopards, elephants and sloth bears come to drink.</p>
+              <div class="card__foot"><a class="btn btn--dark stretched" href="wilpattu.html">Visit page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-cta">
+        <div class="flow">
+          <p class="eyebrow">Field notes</p>
+          <h2>Stories from the wild, <em>once a month.</em></h2>
+        </div>
+        <form class="newsletter" data-newsletter novalidate>
+          <label class="visually-hidden" for="nl-email">Email address</label>
+          <div class="newsletter__row">
+            <input id="nl-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+            <button class="btn" type="submit">Subscribe</button>
+          </div>
+          <small>Sightings, conservation news and park guides. No spam, unsubscribe any time.</small>
+          <p class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Wildlife in Sri Lanka home page">
+            <img src="assets/logo.svg" alt="" width="40" height="40">
+            <span class="brand__text"><span class="brand__name" style="color:var(--on-dark)">Wildlife</span><span class="brand__sub">in Sri Lanka</span></span>
+          </a>
+          <p>Raising awareness of the island's extraordinary wildlife and the people working to protect it.</p>
+          <div class="socials">
+            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-2.5A4.5 4.5 0 0 0 8 7.5V10H5.5v4H8v7h4v-7h3l.5-4H12V8a1 1 0 0 1 1-1h2z"/></svg></a>
+            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+            <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h4.5L20 20h-4.5zM20 4l-6.6 7.2M4 20l6.6-7.2"/></svg></a>
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V17M8 7.5v.01M12 17v-6.5M12 13.5a2.5 2.5 0 0 1 5 0V17"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="introduction.html">Introduction</a></li>
+            <li><a href="animals_in_srilanka.html">Animals of Sri Lanka</a></li>
+            <li><a href="sl_leopard.html">Sri Lankan leopards</a></li>
+            <li><a href="department.html">About the Department</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>National parks</h3>
+          <ul>
+            <li><a href="yala.html">Yala</a></li>
+            <li><a href="wilpattu.html">Wilpattu</a></li>
+            <li><a href="introduction.html#horton">Horton Plains</a></li>
+            <li><a href="introduction.html#hikkaduwa">Hikkaduwa Marine</a></li>
+            <li><a href="introduction.html#minneriya">Minneriya</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Resources</h3>
+          <ul>
+            <li><a href="https://www.dwc.gov.lk/" target="_blank" rel="noopener noreferrer">Dept. of Wildlife Conservation ↗</a></li>
+            <li><a href="https://www.iucnredlist.org/" target="_blank" rel="noopener noreferrer">IUCN Red List ↗</a></li>
+            <li><a href="https://www.worldwildlife.org/" target="_blank" rel="noopener noreferrer">World Wildlife Fund ↗</a></li>
+            <li><a href="https://www.panthera.org/" target="_blank" rel="noopener noreferrer">Panthera ↗</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <p class="footer-wordmark" aria-hidden="true">Sri Lanka</p>
+    <div class="container footer-bottom">
+      <span>© <span data-year>2025</span> Wildlife in Sri Lanka. A student web design project.</span>
+      <a class="back-to-top" href="#top">Back to top <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+    </div>
+  </footer>
 </body>
 </html>
